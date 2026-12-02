@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:27:09Z",
+  "updated_at": "2026-12-02T04:51:24Z",
   "investor_profile": {
     "monthly_dca_budget_eur": 200,
     "recommended_50_30_20_budget_eur": 500,
@@ -55,11 +55,9 @@
     "dynamic_count": 10,
     "support_zone_count": 4,
     "core_status": "🟢 PILOTO AUTOMÁTICO (INTOCABLE)",
-    "core_change_1d_pct": 1.18,
-    "core_price": 128.7,
+    "core_change_1d_pct": 2.18,
+    "core_price": 129.97,
     "history_dates": [
-      "2026-11-17",
-      "2026-11-18",
       "2026-11-19",
       "2026-11-20",
       "2026-11-23",
@@ -67,45 +65,61 @@
       "2026-11-25",
       "2026-11-26",
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02"
     ],
     "memory_days_count": 10
   },
-  "ai_briefing": "¡Hola, doctor! Bienvenido a tu sesión de análisis diario. Hoy tenemos una sesión con movimientos absolutamente salvajes en el sector *biotech* que ponen de manifiesto por qué seguimos tan de cerca los catalizadores clínicos. Ponte cómodo, que diseccionamos la sesión con bisturí.\n\n---\n\n### 1. 🧠 MEMORIA DEL AGENTE (Qué ha cambiado desde la última sesión)\n\nSi comparamos la foto fija de ayer con la de hoy, el mapa de soportes ha sufrido variaciones importantes:\n* **Salidas de soporte:** Dos de nuestros satélites clínicos más seguidos han pegado un estirón alcista tan violento que han abandonado sus zonas de suelo histórico. Hablamos de **BEAM (Beam Therapeutics)**, que salta tras rebotar desde los 23.85 hasta los 25.38 USD, y sobre todo de **SMMT (Summit Therapeutics)**, que protagoniza el titular del día.\n* **Activos que continúan en soporte:** Se mantienen en zona de oportunidades o \"suelo histórico\" de 3 años los siguientes valores: **VYLR** (68.44 USD), **CTVA** (8.2 USD), **SHL.DE** (42.96 EUR) y **DNA** (7.53 USD).\n* **Tendencias de continuidad:** *RHM.DE (Rheinmetall)* encadena una racha de 5 sesiones subiendo (a pesar de la ligera corrección de hoy de -2.11%), mientras que **CTVA** encadenaba 4 sesiones al alza y **VYLR** 3 sesiones consecutivas de recuperación.\n\n---\n\n### 2. 🧭 TU BRÚJULA DE HOY (¿Qué tengo que hacer hoy en XTB?)\n\n* **Veredicto para tu DCA de 200 €/mes:** Mantén el rumbo. No alteres tu plan automático en el núcleo (**EUNL.DE**). \n* **Caminos de compra táctica:** Si quieres inyectar algo de tu capital satélite o aprovechar las **rebajas históricas**, hoy tienes sobre la mesa activos muy interesantes en soporte como **Vylor (VYLR)** en el ámbito de la genética vegetal y semillas pura, o **Siemens Healthineers (SHL.DE)** en el diagnóstico hospitalario europeo. \n* **Ojo con la euforia:** Ver subidas del +86% en un día (como SMMT) o +5.5% (BEAM) recuerda que la volatilidad en salud clínica es extrema. No persigas los precios en subidas parabólicas; respeta tus asignaciones mensuales fijas.\n\n---\n\n### 3. 🛡️ LARGO PLAZO · EL NÚCLEO INTOCABLE (EUNL.DE)\n\n* **Cotización hoy:** 128.7 EUR (+1.18% hoy; +22.8% a 2 años).\n* **Estado de soporte:** Fuera de soporte (RSI en 50.1, zona completamente neutra).\n* **Por qué no se toca:** El iShares Core MSCI World es tu ancla macroeconómica. Al ser un ETF de **acumulación** (los dividendos de las 1,500 mayores empresas del planeta se reinvierten automáticamente sin pasar por tu bolsillo y sin fricción fiscal), estás dejando que el **interés compuesto** trabaje silenciosamente en segundo plano mientras tú te concentras en tus nichos especializados de laboratorio y genética. Es el motor diésel que garantiza que tu patrimonio crezca de forma estructural a largo plazo.\n\n---\n\n### 4. 🎯 TUS GIGANTES DE LABORATORIO, AGTECH Y DEFENSA (Precios vs. Soportes de 3 años)\n\nVamos a tomarle el pulso a los pesos pesados de tu cartera con una visión industrial:\n\n* **Thermo Fisher (TMO):** Cotiza a 689.73 USD (+0.98% hoy). Su soporte de 3 años está lejos (480-510 USD). Con un RSI de 35.6 (coqueteando con zona de sobreventa), encadena dos sesiones corrigiendo, lo cual empieza a dibujarnos una ventana de vigilancia muy atractiva para acumular calidad a mejor precio.\n* **Danaher (DHR):** A 229.94 USD (+0.46% hoy). Su suelo histórico se sitúa en los 190-205 USD. Con un RSI de 43.0, mantiene una trayectoria lateral muy estable. Recordemos que es dueña de gigantes del diagnóstico in vitro como Cepheid y Beckman Coulter.\n* **Siemens Healthineers (SHL.DE):** A 42.96 EUR (-1.31% hoy). ¡Atención aquí! **Se mantiene EnSoporte** dentro de su rango de 39.0-43.0 EUR. Su RSI está en 50.2. Es una oportunidad excelente de compra dentro de tu satélite de laboratorio europeo.\n* **Vylor (VYLR):** A 68.44 USD (-3.03% hoy, tras tres sesiones previas al alza). **Sigue EnSoporte** (68.26-69.82 USD) con un RSI de 31.2 (rozando suelo técnico). Recuerda que este es el puro \"spin-off\" de las semillas Pioneer y CRISPR/Cas9.\n* **VanEck Defense ETF (DFNS.MI):** A 50.4 EUR (+0.94% hoy). Fuera de soporte (suelo en 34-38 EUR) y con un RSI de 47.3. Refleja la solidez geopolítica de la OTAN en tu cartera.\n\n---\n\n### 5. 🔬 SEGUIMIENTO DIARIO · BIOTECH CLÍNICA Y ESCUDO ANTI-DILUCIÓN\n\nEsta sección es tu chaleco antibalas para evitar empresas zombis. Analicemos las constantes vitales de los datos SEC más recientes (30 de septiembre):\n\n* **Bicycle Therapeutics (BCYC):** Precio de 3.37 USD (+4.66% hoy). **EnSoporte** (13.5-16.5 USD). \n  * *Constantes vitales:* Caja de **$469.9M** frente a una quema anual de **$175.2M**. \n  * *Runway:* **32 meses** de vida por delante. \n  * *Riesgo de dilución:* **Bajo** (tiene colchón holgado). \n  * *Insiders:* Sin compras netas recientes; pequeñas ventas técnicas (12 operaciones por $0.06M, habituales para pagos de impuestos).\n* **Beam Therapeutics (BEAM):** Precio de 25.38 USD (+5.57% hoy). Ha rebotado y roto al alza su soporte.\n  * *Constantes vitales:* Caja de **$1,043.9M** (¡más de mil millones!) y quema de **$388.6M**.\n  * *Runway:* **32 meses**.\n  * *Riesgo de dilución:* **Bajo**. \n  * *Insiders:* Ventas menores por $1.19M (planes 10b5-1).\n* **Summit Therapeutics (SMMT):** Precio de **19.86 USD (+86.88% hoy)**. ¡Impresionante salto alcista! Salió de su soporte de 14-18 USD.\n  * *Constantes vitales:* Caja de **$629.8M** y quema anual de **$525.2M**.\n  * *Runway:* **14 meses** (el reloj corre más rápido aquí debido a sus ensayos masivos).\n  * *Riesgo de dilución:* **Medio**. \n  * *Insiders:* Sin movimientos en mercado abierto en 90 días.\n* **Ginkgo Bioworks (DNA):** Precio de 7.53",
+  "ai_briefing": "¡Hola, Doc! Qué gusto saludarte en esta nueva sesión de análisis. Como tu mentor y analista jefe, me encanta ver cómo vas tomando el pulso al mercado mes a mes. Tienes una visión privilegiada: entiendes la ciencia que hay detrás de cada tubo de ensayo, de cada secuenciador, de cada cultivo modificado y de cada anticuerpo biespecífico. Vamos a traducir todo ese ruido financiero a un lenguaje claro, intuitivo y, sobre todo, útil para tus 200 € mensuales en XTB.\n\nAquí tienes tu informe de hoy, desglosado paso a paso.\n\n---\n\n### 1. 🧠 MEMORIA DEL AGENTE (Qué ha cambiado desde la última ronda guardada)\n\nSi comparamos la sesión de hoy con la que guardamos en nuestra memoria el **30 de noviembre**, hay movimientos muy interesantes:\n*   **El mapa de suelos históricos se reduce:** Pasamos de 4 activos en soporte (VYLR, CTVA, SHL.DE, DNA) a **3 activos hoy** (VYLR, CTVA, SHL.DE). **DNA (Ginkgo Bioworks)** ha rebotado ligeramente y sale de su zona de suelo estricta al cotizar a 7.66 USD (su soporte estaba en 6.0-8.5 USD, pero su RSI ha subido a 14.6 y encadena dos sesiones al alza).\n*   **El cohete de la sesión:** **SMMT (Summit Therapeutics)** ha pegado un estirón impresionante del **+15.04% hoy**, acumulando una racha de 5 sesiones seguidas subiendo y situándose con una evolución acumulada de más del +53% desde que empezamos a monitorizarla. Su biespecífico *Ivonescimab* sigue dando alegrías bursátiles.\n*   **Movimientos en Europa y Defensa:** Nuestro índice mundial **EUNL.DE** sigue su marcha alegre encadenando 3 sesiones seguidas subiendo (+2.18% hoy, cotizando a 129.97 EUR). Lo mismo ocurre con el ETF de Defensa **DFNS.MI**, que también encadena 3 sesiones al alza (+2.80% hoy).\n*   **Oxford Nanopore (ONT.L):** Ha tenido un día muy fuerte con un **+8.65%**, recuperando terreno en libras esterlinas (213.6 GBp).\n\n---\n\n### 2. 🧭 TU BRÚJULA DE HOY (¿Qué tengo que hacer hoy en XTB?)\n\n*   **¿Debo hacer algo hoy?:** Tu estrategia **Core-Satellite** mediante DCA (compras periódicas automáticas) está diseñada para mantener el rumbo sin alterarse por los movimientos diarios. Hoy **no hay que tocar el núcleo (EUNL.DE)**; deja que el interés compuesto trabaje en piloto automático.\n*   **¿Dónde están las \"rebajas históricas\" hoy?:** \n    1.  **VYLR (Vylor Inc. - El spin-off de semillas de Corteva):** Sigue en soporte estricto de 3 años (68.0-69.47 USD, cotizando a 67.45 USD) con un RSI muy deprimido de 28.5. Es una oportunidad quirúrgica fantástica para tu satélite de AgTech si quieres destinar parte de tus 30 € de esa categoría.\n    2.  **CTVA (Corteva - Agroquímicos):** Cotiza a 8.26 USD, rozando su suelo de 3 años (7.96-8.34 USD) y con un RSI extremo de 13.9. \n    3.  **SHL.DE (Siemens Healthineers):** A 43.31 EUR, tocando la parte alta de su soporte de 3 años (39.0-43.0 EUR) con un RSI de 50.2, muy equilibrado.\n\n---\n\n### 3. 🛡️ LARGO PLAZO · EL NÚCLEO INTOCABLE (EUNL.DE)\n\n*   **Estado de EUNL.DE:** Hoy cotiza a **129.97 EUR** (+2.18% en el día). Desde finales de octubre acumula una variación muy moderada (-1.33%), pero a 2 años muestra un sólido **+24.0%**.\n*   **Por qué no debemos tocarlo (Analogía sencilla):** Imagina que el MSCI World es una gran cesta de cerezas donde están metidas las 1.500 empresas más potentes del planeta (desde Apple hasta gigantes farmacéuticos y industriales). Al ser un ETF de *Acumulación* (la \"A\" del final), los dividendos que reparten estas empresas no te llegan a la cuenta para que los gastes, sino que el fondo los coge silenciosamente y compra más trocitos de la cesta por ti. Es como plantar un roble: no te pones a desenterrarlo cada vez que hace un día nublado. Lo dejas crecer solo. Tu 50% mensual (100 €) va directo aquí pase lo que pase.\n\n---\n\n### 4. 🎯 TUS GIGANTES DE LABORATORIO, AGTECH Y DEFENSA (Precios vs. Soportes de 3 años)\n\nAquí analizamos a los pesos pesados que dan estabilidad y músculo industrial a tu cartera:\n\n*   **TMO (Thermo Fisher Scientific):** Precio de **676.96 USD** (-1.59% hoy). Su soporte de 3 años está lejos (480-510 USD). Su RSI está en **32.3**, lo que indica que está cerca de estar \"cansada\" o sobrevendida a corto plazo. A 2 años gana un **+32.0%**. Es la columna vertebral de cualquier laboratorio moderno (reactivos, ultracongeladores, secuenciadores); si baja, se compra con descuento.\n*   **DHR (Danaher Corporation):** Precio de **224.79 USD** (-1.83% hoy). Soporte a 3 años en 190-205 USD. RSI en **35.6**. Recuerda que DHR es dueña de Cepheid (la de las PCR rápidas que tanto conoces en los hospitales) y Leica. A 2 años está plana/negativa (-5.0%), lo que demuestra que tras el boom post-pandemia el sector ha digerido el exceso de stock, convirtiéndose en una opción muy racional a largo plazo.\n*   **SHL.DE (Siemens Healthineers):** Precio de **43.31 EUR** (-0.51% hoy). Está **en soporte estricto** (39.0-43.0 EUR) con un RSI de **50.2**. Gigante indiscutible de diagnóstico por imagen y laboratorio clínico en Europa.\n*   **VYLR (Vylor Inc. - Semillas Pioneer/CRISPR):** Precio de **67.45 USD** (-0.19% hoy). **En soporte estricto** (68.0-69.47 USD) y con un RSI de **28.5** (sobreventa clara). Como experto en genética vegetal, sabes el valor que tiene un negocio puro de semillas y edición génica adaptado al cambio climático.\n*   **DFNS.MI (VanEck Defense ETF):** Precio de **51.33 EUR** (+2.80% hoy). Fuera de soporte (suelo a 34-38 EUR), con un RSI de **47.3** y un brutal **+45.4% a 2 años**. Refleja la realidad geopolítica actual: Europa y la OTAN rearmándose.\n\n---\n\n### 5. 🔬 SEGUIMIENTO DIARIO · BIOTECH CLÍNICA Y ESCUDO ANTI-DILUCIÓN\n\nEsta es tu zona de alto voltaje (5% de la cartera, 10 €/mes). Aquí buscamos pepitas de oro en fase clínica, pero aplicando",
   "briefing_sections": [
     {
       "icon": "🧠",
       "title": "1. Memoria del Agente: ¿Qué ha cambiado respecto a los días anteriores?",
-      "body": "Antes de analizar el mercado de hoy, he chequeado nuestra base de datos histórica (`data/bolsa.db`), donde ya acumulamos 23 sesiones registradas desde el 2026-10-27 y 16 titulares nuevos hoy:\n• 📊 ILMN: acumula un -23.8% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 212.96 USD).\n• 📊 ONT.L: acumula un -14.8% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 200.20 GBp).\n• 📊 NDIA.L: acumula un +16.2% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (8.23 -> 9.56 USD).\n• 📊 3BBLACKBIO.BO: acumula un -5.8% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (1387.95 -> 1307.55 INR).\n• 📊 VYLR: acumula un -5.0% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (72.06 -> 68.44 USD).\n\n📌 Recordatorio de nuestra última anotación en el Diario (2026-11-27): El núcleo EUNL.DE marcaba 127.20 € y teníamos en vigilancia de suelo histórico: 6 activos en suelo histórico (VYLR, CTVA, BEAM, DNA, SHL.DE, SMMT)."
+      "body": "Antes de analizar el mercado de hoy, he chequeado nuestra base de datos histórica (`data/bolsa.db`), donde ya acumulamos 24 sesiones registradas desde el 2026-10-27 y 15 titulares nuevos hoy:\n• 📊 ILMN: acumula un -25.4% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 208.35 USD).\n• 📊 ONT.L: acumula un -9.1% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 213.60 GBp).\n• 📊 NDIA.L: acumula un +15.7% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (8.23 -> 9.52 USD).\n• 📊 3BBLACKBIO.BO: acumula un -5.5% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (1387.95 -> 1312.05 INR).\n• 📊 VYLR: acumula un -6.4% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (72.06 -> 67.45 USD).\n\n📌 Recordatorio de nuestra última anotación en el Diario (2026-11-30): El núcleo EUNL.DE marcaba 128.70 € y teníamos en vigilancia de suelo histórico: 4 activos en suelo histórico (VYLR, CTVA, SHL.DE, DNA)."
     },
     {
       "icon": "🧭",
       "title": "2. Tu Brújula de Hoy: ¿Tengo que hacer algo en el bróker?",
-      "body": "Hoy tu cartera de largo plazo está tranquila, pero el radar ha detectado que tienes en 'zona de rebajas históricas' (suelo de los últimos 3 años) a: Vylor Inc. (Spin-Off Puro Semillas Pioneer & CRISPR/Cas9) (VYLR, a 68.44 USD), Corteva Inc. (Solo División Agroquímicos Post-Escisión · Radar) (CTVA, a 8.20 USD), Siemens Healthineers AG (SHL.DE, a 42.96 EUR), Ginkgo Bioworks (Biología Sintética y AgTech) (DNA, a 7.53 USD). ¿Qué significa esto en la práctica? Que si este mes vas a meter tus 200 € en XTB, además de tu reparto habitual, estas empresas están en la franja de precio donde históricamente los grandes fondos dejan de vender y empiezan a comprar porque las ven muy baratas. En el resto de la cartera no tienes que tocar ni vender absolutamente nada."
+      "body": "Hoy tu cartera de largo plazo está tranquila, pero el radar ha detectado que tienes en 'zona de rebajas históricas' (suelo de los últimos 3 años) a: Vylor Inc. (Spin-Off Puro Semillas Pioneer & CRISPR/Cas9) (VYLR, a 67.45 USD), Corteva Inc. (Solo División Agroquímicos Post-Escisión · Radar) (CTVA, a 8.26 USD), Siemens Healthineers AG (SHL.DE, a 43.31 EUR), Ginkgo Bioworks (Biología Sintética y AgTech) (DNA, a 7.66 USD). ¿Qué significa esto en la práctica? Que si este mes vas a meter tus 200 € en XTB, además de tu reparto habitual, estas empresas están en la franja de precio donde históricamente los grandes fondos dejan de vender y empiezan a comprar porque las ven muy baratas. En el resto de la cartera no tienes que tocar ni vender absolutamente nada."
     },
     {
       "icon": "🛡️",
       "title": "3. Estrategia Largo Plazo · El Núcleo Intocable (MSCI World · 50% de tu cartera)",
-      "body": "Tu Núcleo es el ETF iShares Core MSCI World (EUNL.DE), donde va la mitad de tu presupuesto (100 € de cada 200 €). Hoy cotiza a 128.70 € (+1.18% en el día) y acumula una subida del +22.8% en los últimos 2 años (-2.29% desde nuestro primer registro en base de datos). Piensa en este fondo como en la 'selección natural de Darwin' aplicada a la economía: dentro lleva trocitos de las 1.500 empresas más grandes de los países desarrollados (Apple, Microsoft, Nvidia, farmacéuticas, bancos...). Si una empresa se queda obsoleta, el índice la expulsa sola y mete a la nueva ganadora. Además, como elegimos la versión 'Acc' (Acumulación), todos los dividendos que reparten esas 1.500 empresas se reinvierten solos por dentro comprando más acciones sin pasar por tu cuenta bancaria: así hace magia el interés compuesto (ganas beneficios sobre los beneficios anteriores) sin pagar ni un euro a Hacienda hasta dentro de 15 o 20 años."
+      "body": "Tu Núcleo es el ETF iShares Core MSCI World (EUNL.DE), donde va la mitad de tu presupuesto (100 € de cada 200 €). Hoy cotiza a 129.97 € (+2.18% en el día) y acumula una subida del +24.0% en los últimos 2 años (-1.33% desde nuestro primer registro en base de datos). Piensa en este fondo como en la 'selección natural de Darwin' aplicada a la economía: dentro lleva trocitos de las 1.500 empresas más grandes de los países desarrollados (Apple, Microsoft, Nvidia, farmacéuticas, bancos...). Si una empresa se queda obsoleta, el índice la expulsa sola y mete a la nueva ganadora. Además, como elegimos la versión 'Acc' (Acumulación), todos los dividendos que reparten esas 1.500 empresas se reinvierten solos por dentro comprando más acciones sin pasar por tu cuenta bancaria: así hace magia el interés compuesto (ganas beneficios sobre los beneficios anteriores) sin pagar ni un euro a Hacienda hasta dentro de 15 o 20 años."
     },
     {
       "icon": "🎯",
       "title": "4. Tus Satélites Estructurales: Diagnóstico IVD, Genética Vegetal (CRISPR/RNAi) y Defensa",
-      "body": "• Diagnóstico de Laboratorio y Hospitales (20% -> 40 €/mes): Thermo Fisher (TMO, 689.73 USD, +0.98% hoy) y Danaher (DHR, matriz de Cepheid/GeneXpert, Beckman Coulter y Leica, a 229.94 USD, +0.46% hoy) son los que venden 'los picos y las palas' (reactivos, plásticos, secuenciadores NGS de tumor sólido y PCR rápida) a todos los hospitales. Por su parte, Siemens Healthineers (SHL.DE, a 42.96 EUR, -1.31% hoy) está dentro de su zona baja de 3 años (39-43 €).\n\n• Tu Tesis Doctoral en Agricultura y Genética Vegetal (15% -> 30 €/mes): Vylor Inc. (VYLR, hoy a 68.44 USD, -3.03% hoy) es la compañía 100% pura de Semillas Avanzadas (Pioneer, Brevant), germoplasma y edición genética CRISPR/Cas9 nacida tras separarse de Corteva (mientras que la antigua CTVA, hoy a 8.20 USD, se quedó solo con la división de agroquímicos/pesticidas tras la escisión y ya la tenemos marcada con 0 € para no tocarla). Con la nueva legislación europea sobre semillas editadas con CRISPR/Cas sin transgén (NGT1, rumbo a 2028), VYLR te permite invertir exclusivamente en la genética vegetal de alto margen sin comerte el lastre de los agroquímicos tradicionales.\n\n• Escudo Geopolítico y Rearme OTAN (10% -> 20 €/mes): Tu ETF de Defensa VanEck (DFNS.MI, hoy a 50.40 EUR, +0.94% hoy) agrupa a los gigantes del armamento, radares y ciberseguridad militar (como Rheinmetall, Thales o Palantir). En vez de jugártela a adivinar qué fabricante ganará el próximo contrato del Ministerio de Defensa, compras toda la cesta de golpe."
+      "body": "• Diagnóstico de Laboratorio y Hospitales (20% -> 40 €/mes): Thermo Fisher (TMO, 676.96 USD, -1.59% hoy) y Danaher (DHR, matriz de Cepheid/GeneXpert, Beckman Coulter y Leica, a 224.79 USD, -1.83% hoy) son los que venden 'los picos y las palas' (reactivos, plásticos, secuenciadores NGS de tumor sólido y PCR rápida) a todos los hospitales. Por su parte, Siemens Healthineers (SHL.DE, a 43.31 EUR, -0.51% hoy) está dentro de su zona baja de 3 años (39-43 €).\n\n• Tu Tesis Doctoral en Agricultura y Genética Vegetal (15% -> 30 €/mes): Vylor Inc. (VYLR, hoy a 67.45 USD, -0.19% hoy) es la compañía 100% pura de Semillas Avanzadas (Pioneer, Brevant), germoplasma y edición genética CRISPR/Cas9 nacida tras separarse de Corteva (mientras que la antigua CTVA, hoy a 8.26 USD, se quedó solo con la división de agroquímicos/pesticidas tras la escisión y ya la tenemos marcada con 0 € para no tocarla). Con la nueva legislación europea sobre semillas editadas con CRISPR/Cas sin transgén (NGT1, rumbo a 2028), VYLR te permite invertir exclusivamente en la genética vegetal de alto margen sin comerte el lastre de los agroquímicos tradicionales.\n\n• Escudo Geopolítico y Rearme OTAN (10% -> 20 €/mes): Tu ETF de Defensa VanEck (DFNS.MI, hoy a 51.33 EUR, +2.80% hoy) agrupa a los gigantes del armamento, radares y ciberseguridad militar (como Rheinmetall, Thales o Palantir). En vez de jugártela a adivinar qué fabricante ganará el próximo contrato del Ministerio de Defensa, compras toda la cesta de golpe."
     },
     {
       "icon": "🔬",
       "title": "5. Estrategia Dinámica (Seguimiento Diario): Biotech en Fase Clínica y Chequeo Anti-Dilución",
-      "body": "Aquí dedicamos solo el 5% del presupuesto (10 €/mes de 'capital riesgo científico'), pero es la parte que vigilamos todos los días porque las biotecnológicas pequeñas en fase clínica pueden multiplicarse si un ensayo sale bien o hundirse si fracasa o se quedan sin dinero.\n\nChequeo anti-dilución con datos oficiales de la SEC (último 10-Q/10-K y Form 4 de directivos):\n1) Bicycle Therapeutics (Fase Clínica · Péptidos Bicíclicos) (BCYC, 3.37 USD, +4.66% hoy): ⚠️ COTIZA POR DEBAJO DE SU CAJA. Caja e inversiones $469.9M (balance a 2026-09-30), ~32 meses de runway (quema ~$175.2M/año), capitalización ~$101.2M. Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $0.06M (12 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte.\n2) Ginkgo Bioworks (Biología Sintética y AgTech) (DNA, 7.53 USD, +0.87% hoy): ⚠️ CAJA JUSTA. Caja e inversiones $84.5M (balance a 2026-09-30), ~6 meses de runway (quema ~$167.0M/año), capitalización ~$485.7M. Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $1.38M (8 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte.\n3) Beam Therapeutics (Fase Clínica · Base Editing 2.0) (BEAM, 25.38 USD, +5.57% hoy): ✅ CAJA HOLGADA. Caja e inversiones $1043.9M (balance a 2026-09-30), ~32 meses de runway (quema ~$388.6M/año), capitalización ~$2626.7M. Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $1.19M (3 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte.\n4) Guardant Health (Radar Biopsia Líquida ctDNA) (GH, 163.46 USD, +4.76% hoy): ✅ CAJA HOLGADA. Caja e inversiones $1026.8M (balance a 2026-09-30), ~71 meses de runway (quema ~$173.5M/año), capitalización ~$22113.8M. Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $3.35M (11 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte.\n5) Summit Therapeutics (Fase Clínica · Biespecífico Ivonescimab) (SMMT, 19.86 USD, +86.88% hoy): ⚠️ CAJA JUSTA. Caja e inversiones $629.8M (balance a 2026-09-30), ~14 meses de runway (quema ~$525.2M/año), capitalización ~$15883.3M. Directivos: Sin compras ni ventas en mercado abierto en 90 días (6 Form 4 revisados: concesiones, opciones, etc.)."
+      "body": "Aquí dedicamos solo el 5% del presupuesto (10 €/mes de 'capital riesgo científico'), pero es la parte que vigilamos todos los días porque las biotecnológicas pequeñas en fase clínica pueden multiplicarse si un ensayo sale bien o hundirse si fracasa o se quedan sin dinero.\n\nChequeo anti-dilución con datos oficiales de la SEC (último 10-Q/10-K y Form 4 de directivos):\n1) Bicycle Therapeutics (Fase Clínica · Péptidos Bicíclicos) (BCYC, 3.41 USD, +0.00% hoy): ⚠️ COTIZA POR DEBAJO DE SU CAJA. Caja e inversiones $469.9M (balance a 2026-09-30), ~32 meses de runway (quema ~$175.2M/año), capitalización ~$102.4M. Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $0.06M (12 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte.\n2) Ginkgo Bioworks (Biología Sintética y AgTech) (DNA, 7.66 USD, +1.32% hoy): ⚠️ CAJA JUSTA. Caja e inversiones $84.5M (balance a 2026-09-30), ~6 meses de runway (quema ~$167.0M/año), capitalización ~$494.0M. Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $1.38M (8 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte.\n3) Beam Therapeutics (Fase Clínica · Base Editing 2.0) (BEAM, 26.18 USD, +2.31% hoy): ✅ CAJA HOLGADA. Caja e inversiones $1043.9M (balance a 2026-09-30), ~32 meses de runway (quema ~$388.6M/año), capitalización ~$2709.5M. Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $1.19M (3 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte.\n4) Guardant Health (Radar Biopsia Líquida ctDNA) (GH, 160.14 USD, -2.88% hoy): ✅ CAJA HOLGADA. Caja e inversiones $1026.8M (balance a 2026-09-30), ~71 meses de runway (quema ~$173.5M/año), capitalización ~$21664.7M. Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $3.35M (11 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte.\n5) Summit Therapeutics (Fase Clínica · Biespecífico Ivonescimab) (SMMT, 23.48 USD, +15.04% hoy): ⚠️ CAJA JUSTA. Caja e inversiones $629.8M (balance a 2026-09-30), ~14 meses de runway (quema ~$525.2M/año), capitalización ~$18778.5M. Directivos: Sin compras ni ventas en mercado abierto en 90 días (6 Form 4 revisados: concesiones, opciones, etc.)."
     },
     {
       "icon": "📰",
       "title": "6. Radar de Noticias del Día (Traducidas y Conectadas con tus Empresas)",
-      "body": "1. [🆕 NUEVA HOY · FierceBiotech] \"<a href=\"https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech\" hreflang=\"en\">GSK subs in AZ vet to replace cancer chief heading to BioNTech</a>\"\n   👉 Qué significa para ti: 🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual.\n\n2. [🆕 NUEVA HOY · FierceBiotech] \"<a href=\"https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial\" hreflang=\"en\">J&amp;J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial</a>\"\n   👉 Qué significa para ti: 🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual.\n\n3. [🆕 NUEVA HOY · FierceBiotech] \"<a href=\"https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death\" hreflang=\"en\">Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit</a>\"\n   👉 Qué significa para ti: 🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual.\n\n4. [🆕 NUEVA HOY · FierceBiotech] \"<a href=\"https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock\" hreflang=\"en\">FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock</a>\"\n   👉 Qué significa para ti: 🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual."
+      "body": "1. [🆕 NUEVA HOY · FierceBiotech] \"<a href=\"https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes\" hreflang=\"en\">IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes</a>\"\n   👉 Qué significa para ti: 🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual.\n\n2. [🆕 NUEVA HOY · FierceBiotech] \"<a href=\"https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact\" hreflang=\"en\">Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design</a>\"\n   👉 Qué significa para ti: 🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE).\n\n3. [🆕 NUEVA HOY · FierceBiotech] \"<a href=\"https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team\" hreflang=\"en\">Novartis reshuffles top cancer team</a>\"\n   👉 Qué significa para ti: 🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual.\n\n4. [🆕 NUEVA HOY · FierceBiotech] \"<a href=\"https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner\" hreflang=\"en\">MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner</a>\"\n   👉 Qué significa para ti: 🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual."
     }
   ],
-  "memory_comparison_summary": "📊 ILMN: acumula un -23.8% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 212.96 USD). | 📊 ONT.L: acumula un -14.8% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 200.20 GBp). | 📊 NDIA.L: acumula un +16.2% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (8.23 -> 9.56 USD). | 📊 3BBLACKBIO.BO: acumula un -5.8% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (1387.95 -> 1307.55 INR).",
+  "memory_comparison_summary": "📊 ILMN: acumula un -25.4% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 208.35 USD). | 📊 ONT.L: acumula un -9.1% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 213.60 GBp). | 📊 NDIA.L: acumula un +15.7% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (8.23 -> 9.52 USD). | 📊 3BBLACKBIO.BO: acumula un -5.5% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (1387.95 -> 1312.05 INR).",
   "memory_journal": [
+    {
+      "run_date": "2026-12-02",
+      "created_at": "2026-12-02T04:51:24Z",
+      "core_price": 129.97,
+      "support_tickers": [
+        "VYLR",
+        "CTVA",
+        "SHL.DE",
+        "DNA"
+      ],
+      "alerts_summary": "4 activos en suelo histórico (VYLR, CTVA, SHL.DE, DNA)",
+      "key_changes_vs_prev": "📊 ILMN: acumula un -25.4% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 208.35 USD). | 📊 ONT.L: acumula un -9.1% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 213.60 GBp). | 📊 NDIA.L: acumula un +15.7% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (8.23 -> 9.52 USD). | 📊 3BBLACKBIO.BO: acumula un -5.5% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (1387.95 -> 1312.05 INR).",
+      "briefing_excerpt": "Antes de analizar el mercado de hoy, he chequeado nuestra base de datos histórica (`data/bolsa.db`), donde ya acumulamos 24 sesiones registradas desde el 2026-10-27 y 15 titulares nuevos hoy:\n• 📊 ILMN: acumula un -25.4% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 208.35 USD).\n• 📊 ONT.L: acumula un -9.1% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 213.60 GBp).\n• 📊 NDIA.L: acumula un +15.7% desde que nuestro agente empezó a monitorizarla el"
+    },
     {
       "run_date": "2026-11-30",
       "created_at": "2026-11-30T20:27:09Z",
@@ -310,20 +324,6 @@
       "alerts_summary": "5 activos en suelo histórico (VYLR, BEAM, SHL.DE, SMMT, NDIA.L)",
       "key_changes_vs_prev": "📊 ILMN: acumula un -25.2% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 209.03 USD). | 📊 ONT.L: acumula un -14.3% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 201.40 GBp). | 📊 KURE: acumula un +4.1% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (17.67 -> 18.40 USD). | 📊 NDIA.L: acumula un +12.2% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (8.23 -> 9.23 USD).",
       "briefing_excerpt": "Antes de analizar el mercado de hoy, he chequeado nuestra base de datos histórica (`data/bolsa.db`), donde ya acumulamos 12 sesiones registradas desde el 2026-10-27 y 12 titulares nuevos hoy:\n• 📊 ILMN: acumula un -25.2% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 209.03 USD).\n• 📊 ONT.L: acumula un -14.3% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 201.40 GBp).\n• 📊 KURE: acumula un +4.1% desde que nuestro agente empezó a monitorizarla el 2"
-    },
-    {
-      "run_date": "2026-11-11",
-      "created_at": "2026-11-11T15:30:22Z",
-      "core_price": 130.44,
-      "support_tickers": [
-        "VYLR",
-        "SHL.DE",
-        "SMMT",
-        "NDIA.L"
-      ],
-      "alerts_summary": "4 activos en suelo histórico (VYLR, SHL.DE, SMMT, NDIA.L)",
-      "key_changes_vs_prev": "📊 TMO: acumula un +4.0% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (693.02 -> 720.88 USD). | 📊 ILMN: acumula un -22.0% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 217.94 USD). | 📊 ONT.L: acumula un -13.1% desde que nuestro agente empezó a monitorizarla el 2026-10-28 (235.00 -> 204.20 GBp). | 📊 KURE: acumula un +4.2% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (17.67 -> 18.41 USD).",
-      "briefing_excerpt": "Antes de analizar el mercado de hoy, he chequeado nuestra base de datos histórica (`data/bolsa.db`), donde ya acumulamos 10 sesiones registradas desde el 2026-10-27 y 14 titulares nuevos hoy:\n• 📊 TMO: acumula un +4.0% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (693.02 -> 720.88 USD).\n• 📊 ILMN: acumula un -22.0% desde que nuestro agente empezó a monitorizarla el 2026-10-27 (279.47 -> 217.94 USD).\n• 📊 ONT.L: acumula un -13.1% desde que nuestro agente empezó a monitorizarla el 20"
     }
   ],
   "briefing_source": "Mentor IA Google Gemini + Memoria Histórica SQLite",
@@ -340,43 +340,42 @@
       "exchange": "NYSE (EE. UU.)",
       "in_base_dca": true,
       "monthly_allocation_eur": 30.0,
-      "current_price": 68.44,
-      "prev_close": 70.58,
-      "change_1d_pct": -3.03,
-      "change_5d_pct": 0.51,
-      "change_1m_pct": -5.83,
-      "change_1y_pct": 0.26,
-      "change_2y_pct": 0.26,
-      "change_since_first_tracked_pct": -5.02,
-      "streak_days": 3,
+      "current_price": 67.45,
+      "prev_close": 67.58,
+      "change_1d_pct": -0.19,
+      "change_5d_pct": -0.81,
+      "change_1m_pct": -6.84,
+      "change_1y_pct": -1.19,
+      "change_2y_pct": -1.19,
+      "change_since_first_tracked_pct": -6.4,
+      "streak_days": -1,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada -5.02% (anterior cierre registrado 70.65 USD el 2026-11-27, -3.13%) · Encadena 3 sesiones seguidas subiendo.",
-      "value_of_40eur_2y": 40.1,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada -6.40% (anterior cierre registrado 68.44 USD el 2026-11-30, -1.45%)",
+      "value_of_40eur_2y": 39.52,
       "low_3y": 67.26,
       "high_3y": 76.94,
-      "drawdown_3y_pct": -11.05,
-      "sma_50": 71.74,
-      "sma_200": 71.74,
-      "rsi_14": 31.2,
-      "rsi_explanation": "RSI 31/100 (Zona fría / Atractiva): Hay más vendedores que compradores últimamente, lo que deja el precio en niveles interesantes para acumular.",
-      "historical_support_low": 68.26,
-      "historical_support_high": 69.82,
+      "drawdown_3y_pct": -12.33,
+      "sma_50": 71.62,
+      "sma_200": 71.62,
+      "rsi_14": 28.5,
+      "rsi_explanation": "RSI 28/100 (Muy barato / 'Sobreventa'): El mercado ha vendido con pánico exagerado. Históricamente suele ser una gran oportunidad de rebote al alza.",
+      "historical_support_low": 68.0,
+      "historical_support_high": 69.47,
       "in_support_zone": true,
-      "dist_to_support_pct": -2.0,
-      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 68.44 USD, que está en el 12% más bajo de todo su recorrido de los últimos 3 años (suelo entre 68.3 y 69.8 USD, frente a un máximo de 76.9 USD). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'. ⚠️ Ojo: solo hay 42 sesiones de cotización, así que este 'suelo' se calcula con menos de un año de historia y es poco fiable.",
+      "dist_to_support_pct": -2.9,
+      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 67.45 USD, que está en el 2% más bajo de todo su recorrido de los últimos 3 años (suelo entre 68.0 y 69.5 USD, frente a un máximo de 76.9 USD). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'. ⚠️ Ojo: solo hay 43 sesiones de cotización, así que este 'suelo' se calcula con menos de un año de historia y es poco fiable.",
       "opportunity_score": 93,
       "signal_badge": "🎯 EN SUELO HISTÓRICO (OPORTUNIDAD)",
       "signal_color": "emerald",
       "alert_level": "high",
       "reasons": [
-        "🎯 En Suelo Histórico de 3 Años (68.3 - 69.8 USD vs precio actual 68.44 USD): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota.",
-        "Termómetro RSI en 31/100 (Sobreventa): Ha habido demasiadas ventas seguidas y el precio está estadísticamente comprimido."
+        "🎯 En Suelo Histórico de 3 Años (68.0 - 69.5 USD vs precio actual 67.45 USD): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota.",
+        "Termómetro RSI en 28/100 (Sobreventa): Ha habido demasiadas ventas seguidas y el precio está estadísticamente comprimido."
       ],
       "thesis": "JOYA DE TU TESIS DOCTORAL: Compañía 100% pura de Semillas Avanzadas (Pioneer, Brevant), germoplasma y edición genética CRISPR/Cas9 nacida tras la escisión de Corteva (libre del lastre de los agroquímicos tradicionales que se quedaron en CTVA). Posicionada de lleno para capturar la nueva legislación europea sobre semillas editadas CRISPR/Cas (NGT1) y rasgos de resistencia por RNAi.",
       "sell_rule": "Mantener a largo plazo hacia la apertura comercial de semillas NGT1 en la UE (2028). Cotiza solo desde el 1 de octubre de 2026: su 'suelo' se calcula con la poca historia disponible y hay que tomarlo con cautela.",
       "clinical_vitals": null,
       "recent_history": {
-        "2026-11-16": 71.8,
         "2026-11-17": 70.21,
         "2026-11-18": 69.82,
         "2026-11-19": 67.77,
@@ -385,11 +384,12 @@
         "2026-11-24": 68.57,
         "2026-11-25": 69.47,
         "2026-11-27": 70.58,
-        "2026-11-30": 68.44
+        "2026-11-30": 67.58,
+        "2026-12-01": 67.45
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 42,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 43,
       "yahoo_url": "https://finance.yahoo.com/quote/VYLR",
       "price_history": [
         {
@@ -486,7 +486,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 68.44
+          "price": 67.58
+        },
+        {
+          "date": "2026-12-01",
+          "price": 67.45
         }
       ]
     },
@@ -502,21 +506,21 @@
       "exchange": "Xetra (Alemania)",
       "in_base_dca": true,
       "monthly_allocation_eur": 100.0,
-      "current_price": 128.7,
+      "current_price": 129.97,
       "prev_close": 127.2,
-      "change_1d_pct": 1.18,
-      "change_5d_pct": 1.63,
-      "change_1m_pct": -0.76,
-      "change_1y_pct": 15.94,
-      "change_2y_pct": 22.79,
-      "change_since_first_tracked_pct": -2.29,
-      "streak_days": 2,
+      "change_1d_pct": 2.18,
+      "change_5d_pct": 2.63,
+      "change_1m_pct": 0.23,
+      "change_1y_pct": 17.08,
+      "change_2y_pct": 24.01,
+      "change_since_first_tracked_pct": -1.33,
+      "streak_days": 3,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-28 (23 sesiones guardadas): evolución acumulada -2.29% (anterior cierre registrado 127.20 EUR el 2026-11-27, +1.18%) · Encadena 2 sesiones seguidas subiendo.",
-      "value_of_40eur_2y": 49.12,
-      "low_3y": 78.97,
+      "memory_note": "🧠 Memoria desde 2026-10-28 (24 sesiones guardadas): evolución acumulada -1.33% (anterior cierre registrado 128.70 EUR el 2026-11-30, +0.99%) · Encadena 3 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 49.6,
+      "low_3y": 79.82,
       "high_3y": 132.25,
-      "drawdown_3y_pct": -2.68,
+      "drawdown_3y_pct": -1.72,
       "sma_50": 129.32,
       "sma_200": 123.02,
       "rsi_14": 50.1,
@@ -524,15 +528,15 @@
       "historical_support_low": 82.0,
       "historical_support_high": 88.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 46.2,
-      "support_explanation": "Cotizando cerca de sus máximos de 3 años (93% del rango entre 79.0 y 132.2 EUR). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
+      "dist_to_support_pct": 47.7,
+      "support_explanation": "Cotizando cerca de sus máximos de 3 años (96% del rango entre 79.8 y 132.2 EUR). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
       "opportunity_score": 68,
       "signal_badge": "🟢 PILOTO AUTOMÁTICO (INTOCABLE)",
       "signal_color": "green",
       "alert_level": "low",
       "reasons": [
         "Tu fondo índice de las 1.500 mayores empresas del mundo sigue creciendo en piloto automático. Al ser de Acumulación (Acc), cobra los dividendos de Apple, Microsoft, etc. y los reinvierte dentro del fondo sin que tengas que hacer nada ni pagar impuestos hoy.",
-        "Cotización hoy: 128.70 EUR (+1.18% en el día)."
+        "Cotización hoy: 129.97 EUR (+2.18% en el día)."
       ],
       "thesis": "Organismo autolimpiable (selección natural de las 1.500 mayores empresas globales). ETF de Acumulación (Acc): reinvierte dividendos internamente haciendo interés compuesto sin pasar por Hacienda.",
       "sell_rule": "NUNCA vender por pánico ni intentar Market Timing (evitar peaje del 19%-21% en Hacienda y no romper la bola de nieve). Solo tocar en jubilación o compra de vivienda.",
@@ -547,11 +551,11 @@
         "2026-11-25": 122.24,
         "2026-11-26": 125.82,
         "2026-11-27": 127.2,
-        "2026-11-30": 128.7
+        "2026-11-30": 129.97
       },
       "quote_source": "Yahoo Finance",
       "last_session_date": "2026-11-30",
-      "history_sessions": 759,
+      "history_sessions": 758,
       "yahoo_url": "https://finance.yahoo.com/quote/EUNL.DE",
       "price_history": [
         {
@@ -648,193 +652,7 @@
         },
         {
           "date": "2026-11-30",
-          "price": 128.7
-        }
-      ]
-    },
-    {
-      "ticker": "BCYC",
-      "name": "Bicycle Therapeutics (Fase Clínica · Péptidos Bicíclicos)",
-      "category": "sat4_clinical_biotech_dynamic",
-      "category_label": "Satélite 4 · Dinámica Diaria (Biotech Fase Clínica y Biopsia Líquida)",
-      "strategy_mode": "dynamic_daily",
-      "strategy_group": "dynamic",
-      "strategy_label": "Dinámica (Seguimiento Diario)",
-      "currency": "USD",
-      "exchange": "NASDAQ (EE. UU.)",
-      "in_base_dca": true,
-      "monthly_allocation_eur": 10.0,
-      "current_price": 3.37,
-      "prev_close": 3.22,
-      "change_1d_pct": 4.66,
-      "change_5d_pct": 16.21,
-      "change_1m_pct": -11.78,
-      "change_1y_pct": -54.95,
-      "change_2y_pct": -83.11,
-      "change_since_first_tracked_pct": -10.85,
-      "streak_days": 0,
-      "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada -10.85% (anterior cierre registrado 3.23 USD el 2026-11-27, +4.33%)",
-      "value_of_40eur_2y": 6.76,
-      "low_3y": 2.9,
-      "high_3y": 27.51,
-      "drawdown_3y_pct": -87.75,
-      "sma_50": 3.56,
-      "sma_200": 4.27,
-      "rsi_14": 35.7,
-      "rsi_explanation": "RSI 36/100 (Zona fría / Atractiva): Hay más vendedores que compradores últimamente, lo que deja el precio en niveles interesantes para acumular.",
-      "historical_support_low": 13.5,
-      "historical_support_high": 16.5,
-      "in_support_zone": true,
-      "dist_to_support_pct": -79.6,
-      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 3.37 USD, que está en el 2% más bajo de todo su recorrido de los últimos 3 años (suelo entre 13.5 y 16.5 USD, frente a un máximo de 27.5 USD). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'.",
-      "opportunity_score": 56,
-      "signal_badge": "⚠️ RIESGO DILUCIÓN / BAJO CAJA",
-      "signal_color": "red",
-      "alert_level": "high",
-      "reasons": [
-        "🎯 En Suelo Histórico de 3 Años (13.5 - 16.5 USD vs precio actual 3.37 USD): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota.",
-        "⚠️ ALERTA ANTI-DILUCIÓN: toda la empresa vale en bolsa $101.2M, menos que los $469.9M de caja e inversiones que declaró a la SEC (2026-09-30). El mercado duda de que esa caja se convierta en valor; no meter dinero aquí sin un catalizador claro."
-      ],
-      "thesis": "Alternativa disruptiva a los ADCs en tumores sólidos mediante péptidos bicíclicos sintéticos de bajo peso molecular que penetran profundamente en el tumor y se eliminan rápido por vía renal. Alianzas estratégicas con Novartis y Bayer que respaldan su Cash Runway.",
-      "sell_rule": "Vender rápido si: 1) Fracasa ensayo Fase II/III o hay Clinical Hold de la FDA, 2) Cash Runway baja de 12 meses con anuncio de dilución, o 3) Sube >150%-200% tras hito clínico (recoger beneficios).",
-      "clinical_vitals": {
-        "available": true,
-        "source": "SEC EDGAR",
-        "cik": 1761612,
-        "balance_date": "2026-09-30",
-        "total_cash_musd": 469.9,
-        "annual_burn_musd": 175.2,
-        "burn_method": "TTM (anual + acumulado del año - mismo periodo anterior)",
-        "cash_flow_positive": false,
-        "cash_runway_months": 32,
-        "shares_outstanding": 30043486.0,
-        "market_cap_musd": 101.2,
-        "trading_below_cash": true,
-        "dilution_risk": "Bajo",
-        "insiders": {
-          "buy_usd": 0.0,
-          "sell_usd": 62699.950000000004,
-          "buy_tx": 0,
-          "sell_tx": 12,
-          "filings": 6,
-          "errors": 0,
-          "window_days": 90
-        },
-        "insider_activity": "Últimos 90 días: compras $0.00M (0 op.) · ventas $0.06M (12 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte."
-      },
-      "recent_history": {
-        "2026-11-16": 3.18,
-        "2026-11-17": 3.2,
-        "2026-11-18": 3.11,
-        "2026-11-19": 3.05,
-        "2026-11-20": 2.9,
-        "2026-11-23": 3.05,
-        "2026-11-24": 3.22,
-        "2026-11-25": 3.23,
-        "2026-11-27": 3.22,
-        "2026-11-30": 3.37
-      },
-      "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
-      "yahoo_url": "https://finance.yahoo.com/quote/BCYC",
-      "price_history": [
-        {
-          "date": "2026-10-27",
-          "price": 3.78
-        },
-        {
-          "date": "2026-10-28",
-          "price": 3.88
-        },
-        {
-          "date": "2026-10-29",
-          "price": 3.82
-        },
-        {
-          "date": "2026-10-30",
-          "price": 3.66
-        },
-        {
-          "date": "2026-11-02",
-          "price": 3.62
-        },
-        {
-          "date": "2026-11-03",
-          "price": 3.67
-        },
-        {
-          "date": "2026-11-04",
-          "price": 3.72
-        },
-        {
-          "date": "2026-11-05",
-          "price": 3.48
-        },
-        {
-          "date": "2026-11-06",
-          "price": 3.61
-        },
-        {
-          "date": "2026-11-09",
-          "price": 3.77
-        },
-        {
-          "date": "2026-11-10",
-          "price": 3.69
-        },
-        {
-          "date": "2026-11-11",
-          "price": 3.69
-        },
-        {
-          "date": "2026-11-12",
-          "price": 3.45
-        },
-        {
-          "date": "2026-11-13",
-          "price": 3.37
-        },
-        {
-          "date": "2026-11-16",
-          "price": 3.18
-        },
-        {
-          "date": "2026-11-17",
-          "price": 3.2
-        },
-        {
-          "date": "2026-11-18",
-          "price": 3.11
-        },
-        {
-          "date": "2026-11-19",
-          "price": 3.05
-        },
-        {
-          "date": "2026-11-20",
-          "price": 2.9
-        },
-        {
-          "date": "2026-11-23",
-          "price": 3.05
-        },
-        {
-          "date": "2026-11-24",
-          "price": 3.22
-        },
-        {
-          "date": "2026-11-25",
-          "price": 3.23
-        },
-        {
-          "date": "2026-11-27",
-          "price": 3.22
-        },
-        {
-          "date": "2026-11-30",
-          "price": 3.37
+          "price": 129.97
         }
       ]
     },
@@ -850,42 +668,42 @@
       "exchange": "NYSE (EE. UU.)",
       "in_base_dca": true,
       "monthly_allocation_eur": 20.0,
-      "current_price": 689.73,
-      "prev_close": 683.04,
-      "change_1d_pct": 0.98,
-      "change_5d_pct": 3.02,
-      "change_1m_pct": -2.74,
-      "change_1y_pct": 16.74,
-      "change_2y_pct": 34.14,
-      "change_since_first_tracked_pct": -0.47,
-      "streak_days": -2,
+      "current_price": 676.96,
+      "prev_close": 687.9,
+      "change_1d_pct": -1.59,
+      "change_5d_pct": -1.62,
+      "change_1m_pct": -2.88,
+      "change_1y_pct": 15.69,
+      "change_2y_pct": 31.97,
+      "change_since_first_tracked_pct": -2.32,
+      "streak_days": 1,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada -0.47% (anterior cierre registrado 683.74 USD el 2026-11-27, +0.88%) · Encadena 2 sesiones seguidas corrigiendo (vigilar posible suelo).",
-      "value_of_40eur_2y": 53.66,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada -2.32% (anterior cierre registrado 689.73 USD el 2026-11-30, -1.85%)",
+      "value_of_40eur_2y": 52.79,
       "low_3y": 390.26,
       "high_3y": 721.63,
-      "drawdown_3y_pct": -4.42,
-      "sma_50": 683.07,
-      "sma_200": 562.21,
-      "rsi_14": 35.6,
-      "rsi_explanation": "RSI 36/100 (Zona fría / Atractiva): Hay más vendedores que compradores últimamente, lo que deja el precio en niveles interesantes para acumular.",
+      "drawdown_3y_pct": -6.19,
+      "sma_50": 683.4,
+      "sma_200": 563.06,
+      "rsi_14": 32.3,
+      "rsi_explanation": "RSI 32/100 (Zona fría / Atractiva): Hay más vendedores que compradores últimamente, lo que deja el precio en niveles interesantes para acumular.",
       "historical_support_low": 480.0,
       "historical_support_high": 510.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 35.2,
-      "support_explanation": "Cotizando cerca de sus máximos de 3 años (90% del rango entre 390.3 y 721.6 USD). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
-      "opportunity_score": 55,
+      "dist_to_support_pct": 32.7,
+      "support_explanation": "Cotizando cerca de sus máximos de 3 años (87% del rango entre 390.3 y 721.6 USD). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
+      "opportunity_score": 67,
       "signal_badge": "🟢 MANTENER PLAN DCA NORMAL",
       "signal_color": "green",
       "alert_level": "low",
       "reasons": [
-        "Cotizando por encima de su suelo de rebajas de 3 años (480.0 - 510.0 USD). Para tu cuota fija mensual (DCA) sigue adelante sin problema; para meter dinero extra de golpe, sería mejor dejar una Orden Limitada en 510.0 USD."
+        "Cotizando por encima de su suelo de rebajas de 3 años (480.0 - 510.0 USD). Para tu cuota fija mensual (DCA) sigue adelante sin problema; para meter dinero extra de golpe, sería mejor dejar una Orden Limitada en 510.0 USD.",
+        "Termómetro RSI en 32/100 (Sobreventa): Ha habido demasiadas ventas seguidas y el precio está estadísticamente comprimido."
       ],
       "thesis": "El 'Amazon' de los laboratorios: domina desde el plástico de pipetas y medios de cultivo hasta secuenciación masiva (NGS Ion Torrent) para tumor sólido en hospitales españoles.",
       "sell_rule": "Mantener a largo plazo. Sobreponderar o lanzar orden limitada si corrige hacia el soporte histórico de 480$-510$.",
       "clinical_vitals": null,
       "recent_history": {
-        "2026-11-16": 691.33,
         "2026-11-17": 686.79,
         "2026-11-18": 692.74,
         "2026-11-19": 688.75,
@@ -894,11 +712,12 @@
         "2026-11-24": 695.62,
         "2026-11-25": 685.52,
         "2026-11-27": 683.04,
-        "2026-11-30": 689.73
+        "2026-11-30": 687.9,
+        "2026-12-01": 676.96
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/TMO",
       "price_history": [
         {
@@ -995,7 +814,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 689.73
+          "price": 687.9
+        },
+        {
+          "date": "2026-12-01",
+          "price": 676.96
         }
       ]
     },
@@ -1011,42 +834,41 @@
       "exchange": "NYSE (EE. UU.)",
       "in_base_dca": true,
       "monthly_allocation_eur": 20.0,
-      "current_price": 229.94,
-      "prev_close": 228.89,
-      "change_1d_pct": 0.46,
-      "change_5d_pct": 4.35,
-      "change_1m_pct": -2.97,
-      "change_1y_pct": 1.4,
-      "change_2y_pct": -3.25,
-      "change_since_first_tracked_pct": -0.89,
-      "streak_days": 1,
+      "current_price": 224.79,
+      "prev_close": 228.98,
+      "change_1d_pct": -1.83,
+      "change_5d_pct": -0.39,
+      "change_1m_pct": -3.2,
+      "change_1y_pct": 0.29,
+      "change_2y_pct": -4.98,
+      "change_since_first_tracked_pct": -3.11,
+      "streak_days": 2,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada -0.89% (anterior cierre registrado 229.17 USD el 2026-11-27, +0.34%)",
-      "value_of_40eur_2y": 38.7,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada -3.11% (anterior cierre registrado 229.94 USD el 2026-11-30, -2.24%) · Encadena 2 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 38.01,
       "low_3y": 161.91,
       "high_3y": 280.76,
-      "drawdown_3y_pct": -18.1,
-      "sma_50": 226.7,
-      "sma_200": 201.45,
-      "rsi_14": 43.0,
-      "rsi_explanation": "RSI 43/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
+      "drawdown_3y_pct": -19.94,
+      "sma_50": 226.86,
+      "sma_200": 201.51,
+      "rsi_14": 35.6,
+      "rsi_explanation": "RSI 36/100 (Zona fría / Atractiva): Hay más vendedores que compradores últimamente, lo que deja el precio en niveles interesantes para acumular.",
       "historical_support_low": 190.0,
       "historical_support_high": 205.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 12.2,
-      "support_explanation": "En zona media-alta de los últimos 3 años (57% del recorrido entre 161.9 y 280.8 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 205.0 USD.",
-      "opportunity_score": 55,
+      "dist_to_support_pct": 9.7,
+      "support_explanation": "En zona media-alta de los últimos 3 años (53% del recorrido entre 161.9 y 280.8 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 205.0 USD.",
+      "opportunity_score": 67,
       "signal_badge": "🟢 MANTENER PLAN DCA NORMAL",
       "signal_color": "green",
       "alert_level": "low",
       "reasons": [
-        "Cotizando por encima de su suelo de rebajas de 3 años (190.0 - 205.0 USD). Para tu cuota fija mensual (DCA) sigue adelante sin problema; para meter dinero extra de golpe, sería mejor dejar una Orden Limitada en 205.0 USD."
+        "Bastante cerca de su suelo de compra de 3 años (190.0 - 205.0 USD, a solo un +9.7% de distancia)."
       ],
       "thesis": "Dueña de Cepheid (GeneXpert, estándar de oro en PCR rápida hospitalaria), Beckman Coulter (core-labs), Leica Biosystems (anatomía patológica) y Radiometer (gasometrías UCI). Castigada temporalmente por el destocking post-COVID y frenazo en China.",
       "sell_rule": "En zona de soporte histórico (190$-205$) es compra prioritaria para promediar a la baja antes del fin del invierno biotech.",
       "clinical_vitals": null,
       "recent_history": {
-        "2026-11-16": 229.91,
         "2026-11-17": 225.77,
         "2026-11-18": 228.58,
         "2026-11-19": 227.56,
@@ -1055,11 +877,12 @@
         "2026-11-24": 229.09,
         "2026-11-25": 227.35,
         "2026-11-27": 228.89,
-        "2026-11-30": 229.94
+        "2026-11-30": 228.98,
+        "2026-12-01": 224.79
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/DHR",
       "price_history": [
         {
@@ -1156,7 +979,201 @@
         },
         {
           "date": "2026-11-30",
-          "price": 229.94
+          "price": 228.98
+        },
+        {
+          "date": "2026-12-01",
+          "price": 224.79
+        }
+      ]
+    },
+    {
+      "ticker": "BCYC",
+      "name": "Bicycle Therapeutics (Fase Clínica · Péptidos Bicíclicos)",
+      "category": "sat4_clinical_biotech_dynamic",
+      "category_label": "Satélite 4 · Dinámica Diaria (Biotech Fase Clínica y Biopsia Líquida)",
+      "strategy_mode": "dynamic_daily",
+      "strategy_group": "dynamic",
+      "strategy_label": "Dinámica (Seguimiento Diario)",
+      "currency": "USD",
+      "exchange": "NASDAQ (EE. UU.)",
+      "in_base_dca": true,
+      "monthly_allocation_eur": 10.0,
+      "current_price": 3.41,
+      "prev_close": 3.41,
+      "change_1d_pct": 0.0,
+      "change_5d_pct": 11.8,
+      "change_1m_pct": -6.83,
+      "change_1y_pct": -51.56,
+      "change_2y_pct": -83.28,
+      "change_since_first_tracked_pct": -9.79,
+      "streak_days": 1,
+      "support_transition": "unchanged",
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada -9.79% (anterior cierre registrado 3.37 USD el 2026-11-30, +1.19%)",
+      "value_of_40eur_2y": 6.69,
+      "low_3y": 2.9,
+      "high_3y": 27.51,
+      "drawdown_3y_pct": -87.6,
+      "sma_50": 3.55,
+      "sma_200": 4.26,
+      "rsi_14": 39.7,
+      "rsi_explanation": "RSI 40/100 (Zona fría / Atractiva): Hay más vendedores que compradores últimamente, lo que deja el precio en niveles interesantes para acumular.",
+      "historical_support_low": 13.5,
+      "historical_support_high": 16.5,
+      "in_support_zone": true,
+      "dist_to_support_pct": -79.3,
+      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 3.41 USD, que está en el 2% más bajo de todo su recorrido de los últimos 3 años (suelo entre 13.5 y 16.5 USD, frente a un máximo de 27.5 USD). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'.",
+      "opportunity_score": 56,
+      "signal_badge": "⚠️ RIESGO DILUCIÓN / BAJO CAJA",
+      "signal_color": "red",
+      "alert_level": "high",
+      "reasons": [
+        "🎯 En Suelo Histórico de 3 Años (13.5 - 16.5 USD vs precio actual 3.41 USD): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota.",
+        "⚠️ ALERTA ANTI-DILUCIÓN: toda la empresa vale en bolsa $102.4M, menos que los $469.9M de caja e inversiones que declaró a la SEC (2026-09-30). El mercado duda de que esa caja se convierta en valor; no meter dinero aquí sin un catalizador claro."
+      ],
+      "thesis": "Alternativa disruptiva a los ADCs en tumores sólidos mediante péptidos bicíclicos sintéticos de bajo peso molecular que penetran profundamente en el tumor y se eliminan rápido por vía renal. Alianzas estratégicas con Novartis y Bayer que respaldan su Cash Runway.",
+      "sell_rule": "Vender rápido si: 1) Fracasa ensayo Fase II/III o hay Clinical Hold de la FDA, 2) Cash Runway baja de 12 meses con anuncio de dilución, o 3) Sube >150%-200% tras hito clínico (recoger beneficios).",
+      "clinical_vitals": {
+        "available": true,
+        "source": "SEC EDGAR",
+        "cik": 1761612,
+        "balance_date": "2026-09-30",
+        "total_cash_musd": 469.9,
+        "annual_burn_musd": 175.2,
+        "burn_method": "TTM (anual + acumulado del año - mismo periodo anterior)",
+        "cash_flow_positive": false,
+        "cash_runway_months": 32,
+        "shares_outstanding": 30043486.0,
+        "market_cap_musd": 102.4,
+        "trading_below_cash": true,
+        "dilution_risk": "Bajo",
+        "insiders": {
+          "buy_usd": 0.0,
+          "sell_usd": 62699.950000000004,
+          "buy_tx": 0,
+          "sell_tx": 12,
+          "filings": 6,
+          "errors": 0,
+          "window_days": 90
+        },
+        "insider_activity": "Últimos 90 días: compras $0.00M (0 op.) · ventas $0.06M (12 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte."
+      },
+      "recent_history": {
+        "2026-11-17": 3.2,
+        "2026-11-18": 3.11,
+        "2026-11-19": 3.05,
+        "2026-11-20": 2.9,
+        "2026-11-23": 3.05,
+        "2026-11-24": 3.22,
+        "2026-11-25": 3.23,
+        "2026-11-27": 3.22,
+        "2026-11-30": 3.41,
+        "2026-12-01": 3.41
+      },
+      "quote_source": "Yahoo Finance",
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
+      "yahoo_url": "https://finance.yahoo.com/quote/BCYC",
+      "price_history": [
+        {
+          "date": "2026-10-27",
+          "price": 3.78
+        },
+        {
+          "date": "2026-10-28",
+          "price": 3.88
+        },
+        {
+          "date": "2026-10-29",
+          "price": 3.82
+        },
+        {
+          "date": "2026-10-30",
+          "price": 3.66
+        },
+        {
+          "date": "2026-11-02",
+          "price": 3.62
+        },
+        {
+          "date": "2026-11-03",
+          "price": 3.67
+        },
+        {
+          "date": "2026-11-04",
+          "price": 3.72
+        },
+        {
+          "date": "2026-11-05",
+          "price": 3.48
+        },
+        {
+          "date": "2026-11-06",
+          "price": 3.61
+        },
+        {
+          "date": "2026-11-09",
+          "price": 3.77
+        },
+        {
+          "date": "2026-11-10",
+          "price": 3.69
+        },
+        {
+          "date": "2026-11-11",
+          "price": 3.69
+        },
+        {
+          "date": "2026-11-12",
+          "price": 3.45
+        },
+        {
+          "date": "2026-11-13",
+          "price": 3.37
+        },
+        {
+          "date": "2026-11-16",
+          "price": 3.18
+        },
+        {
+          "date": "2026-11-17",
+          "price": 3.2
+        },
+        {
+          "date": "2026-11-18",
+          "price": 3.11
+        },
+        {
+          "date": "2026-11-19",
+          "price": 3.05
+        },
+        {
+          "date": "2026-11-20",
+          "price": 2.9
+        },
+        {
+          "date": "2026-11-23",
+          "price": 3.05
+        },
+        {
+          "date": "2026-11-24",
+          "price": 3.22
+        },
+        {
+          "date": "2026-11-25",
+          "price": 3.23
+        },
+        {
+          "date": "2026-11-27",
+          "price": 3.22
+        },
+        {
+          "date": "2026-11-30",
+          "price": 3.41
+        },
+        {
+          "date": "2026-12-01",
+          "price": 3.41
         }
       ]
     },
@@ -1172,21 +1189,21 @@
       "exchange": "Borsa Italiana / Xetra (UCITS)",
       "in_base_dca": true,
       "monthly_allocation_eur": 20.0,
-      "current_price": 50.4,
+      "current_price": 51.33,
       "prev_close": 49.93,
-      "change_1d_pct": 0.94,
-      "change_5d_pct": 6.08,
-      "change_1m_pct": -4.38,
-      "change_1y_pct": 2.25,
-      "change_2y_pct": 42.74,
-      "change_since_first_tracked_pct": -3.58,
-      "streak_days": 2,
+      "change_1d_pct": 2.8,
+      "change_5d_pct": 8.04,
+      "change_1m_pct": -2.62,
+      "change_1y_pct": 4.14,
+      "change_2y_pct": 45.37,
+      "change_since_first_tracked_pct": -1.8,
+      "streak_days": 3,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-28 (23 sesiones guardadas): evolución acumulada -3.58% (anterior cierre registrado 49.93 EUR el 2026-11-27, +0.94%) · Encadena 2 sesiones seguidas subiendo.",
-      "value_of_40eur_2y": 57.1,
+      "memory_note": "🧠 Memoria desde 2026-10-28 (24 sesiones guardadas): evolución acumulada -1.80% (anterior cierre registrado 50.40 EUR el 2026-11-30, +1.85%) · Encadena 3 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 58.15,
       "low_3y": 22.68,
       "high_3y": 64.17,
-      "drawdown_3y_pct": -21.46,
+      "drawdown_3y_pct": -20.01,
       "sma_50": 50.59,
       "sma_200": 54.23,
       "rsi_14": 47.3,
@@ -1194,8 +1211,8 @@
       "historical_support_low": 34.0,
       "historical_support_high": 38.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 32.6,
-      "support_explanation": "En zona media-alta de los últimos 3 años (67% del recorrido entre 22.7 y 64.2 EUR). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 38.0 EUR.",
+      "dist_to_support_pct": 35.1,
+      "support_explanation": "En zona media-alta de los últimos 3 años (69% del recorrido entre 22.7 y 64.2 EUR). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 38.0 EUR.",
       "opportunity_score": 55,
       "signal_badge": "🟢 MANTENER PLAN DCA NORMAL",
       "signal_color": "green",
@@ -1216,11 +1233,11 @@
         "2026-11-25": 46.9,
         "2026-11-26": 48.39,
         "2026-11-27": 49.93,
-        "2026-11-30": 50.4
+        "2026-11-30": 51.33
       },
       "quote_source": "Yahoo Finance",
       "last_session_date": "2026-11-30",
-      "history_sessions": 757,
+      "history_sessions": 756,
       "yahoo_url": "https://finance.yahoo.com/quote/DFNS.MI",
       "price_history": [
         {
@@ -1317,7 +1334,7 @@
         },
         {
           "date": "2026-11-30",
-          "price": 50.4
+          "price": 51.33
         }
       ]
     },
@@ -1333,43 +1350,42 @@
       "exchange": "NYSE (EE. UU.)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 8.2,
-      "prev_close": 8.26,
-      "change_1d_pct": -0.79,
-      "change_5d_pct": 3.87,
-      "change_1m_pct": -28.55,
-      "change_1y_pct": -19.02,
-      "change_2y_pct": -14.81,
-      "change_since_first_tracked_pct": -29.49,
-      "streak_days": 4,
+      "current_price": 8.26,
+      "prev_close": 8.12,
+      "change_1d_pct": 1.72,
+      "change_5d_pct": 1.98,
+      "change_1m_pct": -29.04,
+      "change_1y_pct": -17.23,
+      "change_2y_pct": -12.96,
+      "change_since_first_tracked_pct": -28.98,
+      "streak_days": -1,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada -29.49% (anterior cierre registrado 8.28 USD el 2026-11-27, -0.97%) · Encadena 4 sesiones seguidas subiendo.",
-      "value_of_40eur_2y": 34.08,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada -28.98% (anterior cierre registrado 8.20 USD el 2026-11-30, +0.73%)",
+      "value_of_40eur_2y": 34.82,
       "low_3y": 6.59,
       "high_3y": 14.45,
-      "drawdown_3y_pct": -43.29,
-      "sma_50": 11.45,
-      "sma_200": 11.99,
-      "rsi_14": 12.7,
-      "rsi_explanation": "RSI 13/100 (Muy barato / 'Sobreventa'): El mercado ha vendido con pánico exagerado. Históricamente suele ser una gran oportunidad de rebote al alza.",
+      "drawdown_3y_pct": -42.84,
+      "sma_50": 11.38,
+      "sma_200": 11.97,
+      "rsi_14": 13.9,
+      "rsi_explanation": "RSI 14/100 (Muy barato / 'Sobreventa'): El mercado ha vendido con pánico exagerado. Históricamente suele ser una gran oportunidad de rebote al alza.",
       "historical_support_low": 7.96,
       "historical_support_high": 8.34,
       "in_support_zone": true,
-      "dist_to_support_pct": -1.7,
-      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 8.20 USD, que está en el 20% más bajo de todo su recorrido de los últimos 3 años (suelo entre 8.0 y 8.3 USD, frente a un máximo de 14.4 USD). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'.",
+      "dist_to_support_pct": -1.0,
+      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 8.26 USD, que está en el 21% más bajo de todo su recorrido de los últimos 3 años (suelo entre 8.0 y 8.3 USD, frente a un máximo de 14.4 USD). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'.",
       "opportunity_score": 93,
       "signal_badge": "🎯 EN SUELO HISTÓRICO (OPORTUNIDAD)",
       "signal_color": "emerald",
       "alert_level": "high",
       "reasons": [
-        "🎯 En Suelo Histórico de 3 Años (8.0 - 8.3 USD vs precio actual 8.20 USD): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota.",
-        "Termómetro RSI en 13/100 (Sobreventa): Ha habido demasiadas ventas seguidas y el precio está estadísticamente comprimido."
+        "🎯 En Suelo Histórico de 3 Años (8.0 - 8.3 USD vs precio actual 8.26 USD): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota.",
+        "Termómetro RSI en 14/100 (Sobreventa): Ha habido demasiadas ventas seguidas y el precio está estadísticamente comprimido."
       ],
       "thesis": "⚠️ OJO (NO INVERTIR TU DCA AQUÍ): Tras la separación de Corteva en dos empresas, el ticker CTVA se ha quedado únicamente con la división de Agroquímicos / Pesticidas químicos tradicionales (que sufre presión de márgenes y destocking). La división de Semillas Pioneer y genética CRISPR/Cas9 que tú buscas para la nueva ley europea NGT1 cotiza ahora por separado bajo el ticker VYLR (Vylor Inc.).",
       "sell_rule": "Mantenida en el radar con 0 € solo para vigilar el sector químico frente al de semillas (VYLR).",
       "clinical_vitals": null,
       "recent_history": {
-        "2026-11-16": 9.04,
         "2026-11-17": 8.82,
         "2026-11-18": 8.36,
         "2026-11-19": 8.12,
@@ -1378,11 +1394,12 @@
         "2026-11-24": 8.16,
         "2026-11-25": 8.23,
         "2026-11-27": 8.26,
-        "2026-11-30": 8.2
+        "2026-11-30": 8.12,
+        "2026-12-01": 8.26
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/CTVA",
       "price_history": [
         {
@@ -1479,7 +1496,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 8.2
+          "price": 8.12
+        },
+        {
+          "date": "2026-12-01",
+          "price": 8.26
         }
       ]
     },
@@ -1495,21 +1516,21 @@
       "exchange": "Xetra (Alemania)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 42.96,
+      "current_price": 43.31,
       "prev_close": 43.53,
-      "change_1d_pct": -1.31,
-      "change_5d_pct": -0.37,
-      "change_1m_pct": 0.16,
-      "change_1y_pct": 0.68,
-      "change_2y_pct": -16.91,
-      "change_since_first_tracked_pct": 0.87,
-      "streak_days": 0,
+      "change_1d_pct": -0.51,
+      "change_5d_pct": 0.44,
+      "change_1m_pct": 0.98,
+      "change_1y_pct": 1.5,
+      "change_2y_pct": -16.23,
+      "change_since_first_tracked_pct": 1.69,
+      "streak_days": -1,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-28 (23 sesiones guardadas): evolución acumulada +0.87% (anterior cierre registrado 43.53 EUR el 2026-11-27, -1.31%)",
-      "value_of_40eur_2y": 33.24,
+      "memory_note": "🧠 Memoria desde 2026-10-28 (24 sesiones guardadas): evolución acumulada +1.69% (anterior cierre registrado 42.96 EUR el 2026-11-30, +0.81%)",
+      "value_of_40eur_2y": 33.51,
       "low_3y": 33.4,
       "high_3y": 58.0,
-      "drawdown_3y_pct": -25.93,
+      "drawdown_3y_pct": -25.33,
       "sma_50": 41.4,
       "sma_200": 38.04,
       "rsi_14": 50.2,
@@ -1517,14 +1538,14 @@
       "historical_support_low": 39.0,
       "historical_support_high": 43.0,
       "in_support_zone": true,
-      "dist_to_support_pct": -0.1,
-      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 42.96 EUR, que está en el 39% más bajo de todo su recorrido de los últimos 3 años (suelo entre 39.0 y 43.0 EUR, frente a un máximo de 58.0 EUR). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'.",
+      "dist_to_support_pct": 0.7,
+      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 43.31 EUR, que está en el 40% más bajo de todo su recorrido de los últimos 3 años (suelo entre 39.0 y 43.0 EUR, frente a un máximo de 58.0 EUR). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'.",
       "opportunity_score": 81,
       "signal_badge": "🎯 EN SUELO HISTÓRICO (OPORTUNIDAD)",
       "signal_color": "emerald",
       "alert_level": "high",
       "reasons": [
-        "🎯 En Suelo Histórico de 3 Años (39.0 - 43.0 EUR vs precio actual 42.96 EUR): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota."
+        "🎯 En Suelo Histórico de 3 Años (39.0 - 43.0 EUR vs precio actual 43.31 EUR): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota."
       ],
       "thesis": "Ganando cuota masiva en cadenas automatizadas de bioquímica (Atellica Core-Labs) en hospitales públicos españoles frente a Roche, más liderazgo en radioterapia oncológica (Varian). Cotiza en euros (0% comisión de cambio de divisa).",
       "sell_rule": "Vigilar soporte histórico de 39€-43€ (penalizada por controles de precios en China y logística de Varian).",
@@ -1539,11 +1560,11 @@
         "2026-11-25": 42.91,
         "2026-11-26": 43.53,
         "2026-11-27": 43.53,
-        "2026-11-30": 42.96
+        "2026-11-30": 43.31
       },
       "quote_source": "Yahoo Finance",
       "last_session_date": "2026-11-30",
-      "history_sessions": 761,
+      "history_sessions": 760,
       "yahoo_url": "https://finance.yahoo.com/quote/SHL.DE",
       "price_history": [
         {
@@ -1640,7 +1661,7 @@
         },
         {
           "date": "2026-11-30",
-          "price": 42.96
+          "price": 43.31
         }
       ]
     },
@@ -1656,37 +1677,37 @@
       "exchange": "NYSE (EE. UU.)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 7.53,
-      "prev_close": 7.46,
-      "change_1d_pct": 0.87,
-      "change_5d_pct": 0.87,
-      "change_1m_pct": -40.93,
-      "change_1y_pct": -18.91,
-      "change_2y_pct": -7.56,
-      "change_since_first_tracked_pct": -33.19,
-      "streak_days": 1,
+      "current_price": 7.66,
+      "prev_close": 7.56,
+      "change_1d_pct": 1.32,
+      "change_5d_pct": -1.16,
+      "change_1m_pct": -31.67,
+      "change_1y_pct": -11.45,
+      "change_2y_pct": -3.65,
+      "change_since_first_tracked_pct": -32.03,
+      "streak_days": 2,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada -33.19% (anterior cierre registrado 7.42 USD el 2026-11-27, +1.48%)",
-      "value_of_40eur_2y": 36.98,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada -32.03% (anterior cierre registrado 7.53 USD el 2026-11-30, +1.73%) · Encadena 2 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 38.54,
       "low_3y": 5.36,
       "high_3y": 71.6,
-      "drawdown_3y_pct": -89.49,
-      "sma_50": 10.44,
-      "sma_200": 8.58,
-      "rsi_14": 12.1,
-      "rsi_explanation": "RSI 12/100 (Muy barato / 'Sobreventa'): El mercado ha vendido con pánico exagerado. Históricamente suele ser una gran oportunidad de rebote al alza.",
+      "drawdown_3y_pct": -89.3,
+      "sma_50": 10.43,
+      "sma_200": 8.57,
+      "rsi_14": 14.6,
+      "rsi_explanation": "RSI 15/100 (Muy barato / 'Sobreventa'): El mercado ha vendido con pánico exagerado. Históricamente suele ser una gran oportunidad de rebote al alza.",
       "historical_support_low": 6.0,
       "historical_support_high": 8.5,
       "in_support_zone": true,
-      "dist_to_support_pct": -11.4,
-      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 7.53 USD, que está en el 3% más bajo de todo su recorrido de los últimos 3 años (suelo entre 6.0 y 8.5 USD, frente a un máximo de 71.6 USD). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'.",
+      "dist_to_support_pct": -9.9,
+      "support_explanation": "🎯 ¡EN ZONA DE REBAJAS HISTÓRICAS! Hoy cotiza a 7.66 USD, que está en el 3% más bajo de todo su recorrido de los últimos 3 años (suelo entre 6.0 y 8.5 USD, frente a un máximo de 71.6 USD). En bolsa, a este suelo donde la caída suele frenarse porque los grandes fondos ven el precio irresistible se le llama 'Soporte Histórico'.",
       "opportunity_score": 75,
       "signal_badge": "⚠️ VIGILAR CAJA (<15 MESES)",
       "signal_color": "amber",
       "alert_level": "high",
       "reasons": [
-        "🎯 En Suelo Histórico de 3 Años (6.0 - 8.5 USD vs precio actual 7.53 USD): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota.",
-        "Termómetro RSI en 12/100 (Sobreventa): Ha habido demasiadas ventas seguidas y el precio está estadísticamente comprimido.",
+        "🎯 En Suelo Histórico de 3 Años (6.0 - 8.5 USD vs precio actual 7.66 USD): Está en la franja más barata de los últimos 3 años, donde históricamente deja de caer y rebota.",
+        "Termómetro RSI en 15/100 (Sobreventa): Ha habido demasiadas ventas seguidas y el precio está estadísticamente comprimido.",
         "⚠️ Cuidado con la caja: $84.5M a 2026-09-30 y quema ~$167.0M/año → unos 6 meses de vida. Riesgo de ampliación de capital que diluya tu participación."
       ],
       "thesis": "Foundry de biología sintética, diseño de cepas para agricultura celular y microbioma agrícola (acuerdo con Bayer/Corteva). Alto riesgo de quema de caja.",
@@ -1702,7 +1723,7 @@
         "cash_flow_positive": false,
         "cash_runway_months": 6,
         "shares_outstanding": 64497031.0,
-        "market_cap_musd": 485.7,
+        "market_cap_musd": 494.0,
         "trading_below_cash": false,
         "dilution_risk": "Alto",
         "insiders": {
@@ -1717,7 +1738,6 @@
         "insider_activity": "Últimos 90 días: compras $0.00M (0 op.) · ventas $1.38M (8 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte."
       },
       "recent_history": {
-        "2026-11-16": 8.5,
         "2026-11-17": 8.32,
         "2026-11-18": 8.44,
         "2026-11-19": 8.2,
@@ -1726,11 +1746,12 @@
         "2026-11-24": 7.52,
         "2026-11-25": 7.17,
         "2026-11-27": 7.46,
-        "2026-11-30": 7.53
+        "2026-11-30": 7.56,
+        "2026-12-01": 7.66
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/DNA",
       "price_history": [
         {
@@ -1827,7 +1848,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 7.53
+          "price": 7.56
+        },
+        {
+          "date": "2026-12-01",
+          "price": 7.66
         }
       ]
     },
@@ -1843,36 +1868,36 @@
       "exchange": "NASDAQ (EE. UU.)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 25.38,
-      "prev_close": 24.04,
-      "change_1d_pct": 5.57,
-      "change_5d_pct": 21.44,
-      "change_1m_pct": -12.0,
-      "change_1y_pct": 0.2,
-      "change_2y_pct": -4.77,
-      "change_since_first_tracked_pct": 1.93,
-      "streak_days": 1,
-      "support_transition": "exited_support",
-      "memory_note": "📈 Ha rebotado y salido al alza de su zona de soporte (venía de 23.85 USD el 2026-11-27).",
-      "value_of_40eur_2y": 38.09,
+      "current_price": 26.18,
+      "prev_close": 25.59,
+      "change_1d_pct": 2.31,
+      "change_5d_pct": 14.52,
+      "change_1m_pct": -3.86,
+      "change_1y_pct": 8.86,
+      "change_2y_pct": 1.32,
+      "change_since_first_tracked_pct": 5.14,
+      "streak_days": 2,
+      "support_transition": "unchanged",
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada +5.14% (anterior cierre registrado 25.38 USD el 2026-11-30, +3.15%) · Encadena 2 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 40.53,
       "low_3y": 14.54,
       "high_3y": 45.07,
-      "drawdown_3y_pct": -43.69,
-      "sma_50": 24.64,
-      "sma_200": 27.65,
-      "rsi_14": 43.9,
-      "rsi_explanation": "RSI 44/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
+      "drawdown_3y_pct": -41.91,
+      "sma_50": 24.66,
+      "sma_200": 27.64,
+      "rsi_14": 54.1,
+      "rsi_explanation": "RSI 54/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
       "historical_support_low": 20.0,
       "historical_support_high": 24.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 5.7,
-      "support_explanation": "Precio razonable en la mitad baja de los últimos 3 años (está en el 36% de su rango entre el mínimo de 14.5 USD y el máximo de 45.1 USD). Su zona de 'chollo histórico' empieza si baja a 24.0 USD.",
+      "dist_to_support_pct": 9.1,
+      "support_explanation": "Precio razonable en la mitad baja de los últimos 3 años (está en el 38% de su rango entre el mínimo de 14.5 USD y el máximo de 45.1 USD). Su zona de 'chollo histórico' empieza si baja a 24.0 USD.",
       "opportunity_score": 73,
-      "signal_badge": "🔥 MOVIMIENTO FUERTE HOY (+5.6%)",
+      "signal_badge": "🔬 VIGILANCIA DIARIA (FASE CLÍNICA)",
       "signal_color": "blue",
       "alert_level": "medium",
       "reasons": [
-        "Bastante cerca de su suelo de compra de 3 años (20.0 - 24.0 USD, a solo un +5.7% de distancia).",
+        "Bastante cerca de su suelo de compra de 3 años (20.0 - 24.0 USD, a solo un +9.1% de distancia).",
         "✅ Caja holgada: $1043.9M a 2026-09-30 frente a una quema de ~$388.6M/año → unos 32 meses de vida sin necesitar ampliar capital.",
         "👔 Directivos: Últimos 90 días: compras $0.00M (0 op.) · ventas $1.19M (3 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte."
       ],
@@ -1889,7 +1914,7 @@
         "cash_flow_positive": false,
         "cash_runway_months": 32,
         "shares_outstanding": 103495644.0,
-        "market_cap_musd": 2626.7,
+        "market_cap_musd": 2709.5,
         "trading_below_cash": false,
         "dilution_risk": "Bajo",
         "insiders": {
@@ -1904,7 +1929,6 @@
         "insider_activity": "Últimos 90 días: compras $0.00M (0 op.) · ventas $1.19M (3 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte."
       },
       "recent_history": {
-        "2026-11-16": 20.94,
         "2026-11-17": 20.65,
         "2026-11-18": 21.01,
         "2026-11-19": 20.94,
@@ -1913,11 +1937,12 @@
         "2026-11-24": 24.26,
         "2026-11-25": 23.83,
         "2026-11-27": 24.04,
-        "2026-11-30": 25.38
+        "2026-11-30": 25.59,
+        "2026-12-01": 26.18
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/BEAM",
       "price_history": [
         {
@@ -2014,7 +2039,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 25.38
+          "price": 25.59
+        },
+        {
+          "date": "2026-12-01",
+          "price": 26.18
         }
       ]
     },
@@ -2030,21 +2059,21 @@
       "exchange": "LSE / Xetra (UCITS)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 9.56,
+      "current_price": 9.52,
       "prev_close": 9.44,
-      "change_1d_pct": 1.26,
-      "change_5d_pct": 3.12,
-      "change_1m_pct": 13.66,
-      "change_1y_pct": -1.76,
-      "change_2y_pct": -2.66,
-      "change_since_first_tracked_pct": 16.16,
-      "streak_days": -1,
+      "change_1d_pct": 0.83,
+      "change_5d_pct": 2.68,
+      "change_1m_pct": 13.17,
+      "change_1y_pct": -2.18,
+      "change_2y_pct": -3.08,
+      "change_since_first_tracked_pct": 15.67,
+      "streak_days": 1,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-28 (23 sesiones guardadas): evolución acumulada +16.16% (anterior cierre registrado 9.44 USD el 2026-11-27, +1.27%)",
-      "value_of_40eur_2y": 38.94,
+      "memory_note": "🧠 Memoria desde 2026-10-28 (24 sesiones guardadas): evolución acumulada +15.67% (anterior cierre registrado 9.56 USD el 2026-11-30, -0.42%)",
+      "value_of_40eur_2y": 38.77,
       "low_3y": 7.99,
       "high_3y": 10.72,
-      "drawdown_3y_pct": -10.83,
+      "drawdown_3y_pct": -11.21,
       "sma_50": 8.69,
       "sma_200": 8.75,
       "rsi_14": 64.3,
@@ -2052,14 +2081,14 @@
       "historical_support_low": 8.0,
       "historical_support_high": 9.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 6.2,
-      "support_explanation": "En zona media-alta de los últimos 3 años (58% del recorrido entre 8.0 y 10.7 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 9.0 USD.",
+      "dist_to_support_pct": 5.8,
+      "support_explanation": "En zona media-alta de los últimos 3 años (56% del recorrido entre 8.0 y 10.7 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 9.0 USD.",
       "opportunity_score": 67,
       "signal_badge": "🟢 MANTENER PLAN DCA NORMAL",
       "signal_color": "green",
       "alert_level": "low",
       "reasons": [
-        "Bastante cerca de su suelo de compra de 3 años (8.0 - 9.0 USD, a solo un +6.2% de distancia)."
+        "Bastante cerca de su suelo de compra de 3 años (8.0 - 9.0 USD, a solo un +5.8% de distancia)."
       ],
       "thesis": "Puerta de entrada regulada UCITS al boom demográfico, farmacéutico y de diagnóstico de la India (ante la restricción de compra directa de micro-caps indias como 3B Blackbio DX).",
       "sell_rule": "Acumulación a largo plazo por tendencia de 'Friendshoring' e infraestructura sanitaria india.",
@@ -2074,11 +2103,11 @@
         "2026-11-25": 9.42,
         "2026-11-26": 9.46,
         "2026-11-27": 9.44,
-        "2026-11-30": 9.56
+        "2026-11-30": 9.52
       },
       "quote_source": "Yahoo Finance",
       "last_session_date": "2026-11-30",
-      "history_sessions": 759,
+      "history_sessions": 758,
       "yahoo_url": "https://finance.yahoo.com/quote/NDIA.L",
       "price_history": [
         {
@@ -2175,7 +2204,7 @@
         },
         {
           "date": "2026-11-30",
-          "price": 9.56
+          "price": 9.52
         }
       ]
     },
@@ -2191,43 +2220,41 @@
       "exchange": "BSE / NSE (India - Solo Radar)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 1307.55,
-      "prev_close": 1329.55,
-      "change_1d_pct": -1.65,
-      "change_5d_pct": -0.71,
-      "change_1m_pct": -5.79,
-      "change_1y_pct": -1.03,
-      "change_2y_pct": -0.92,
-      "change_since_first_tracked_pct": -5.79,
+      "current_price": 1312.05,
+      "prev_close": 1307.55,
+      "change_1d_pct": 0.34,
+      "change_5d_pct": -2.45,
+      "change_1m_pct": -3.49,
+      "change_1y_pct": 2.39,
+      "change_2y_pct": -17.81,
+      "change_since_first_tracked_pct": -5.47,
       "streak_days": -3,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (22 sesiones guardadas): evolución acumulada -5.79% (anterior cierre registrado 1297.20 INR el 2026-11-27, +0.80%) · Encadena 3 sesiones seguidas corrigiendo (vigilar posible suelo).",
-      "value_of_40eur_2y": 39.63,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (22 sesiones guardadas): evolución acumulada -5.47% (anterior cierre registrado 1307.55 INR el 2026-11-27, +0.34%) · Encadena 3 sesiones seguidas corrigiendo (vigilar posible suelo).",
+      "value_of_40eur_2y": 32.88,
       "low_3y": 676.55,
       "high_3y": 2182.7,
-      "drawdown_3y_pct": -40.09,
-      "sma_50": 1404.89,
-      "sma_200": 1320.77,
-      "rsi_14": 47.8,
-      "rsi_explanation": "RSI 48/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
+      "drawdown_3y_pct": -39.89,
+      "sma_50": 1404.27,
+      "sma_200": 1317.68,
+      "rsi_14": 53.9,
+      "rsi_explanation": "RSI 54/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
       "historical_support_low": 1000.0,
       "historical_support_high": 1200.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 9.0,
+      "dist_to_support_pct": 9.3,
       "support_explanation": "En zona media-alta de los últimos 3 años (42% del recorrido entre 676.5 y 2182.7 INR). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 1200.0 INR.",
       "opportunity_score": 67,
       "signal_badge": "🔬 VIGILANCIA DIARIA (FASE CLÍNICA)",
       "signal_color": "blue",
       "alert_level": "medium",
       "reasons": [
-        "Bastante cerca de su suelo de compra de 3 años (1000.0 - 1200.0 INR, a solo un +9.0% de distancia)."
+        "Bastante cerca de su suelo de compra de 3 años (1000.0 - 1200.0 INR, a solo un +9.3% de distancia)."
       ],
       "thesis": "Referencia directa en kits de diagnóstico molecular PCR/qPCR (TRUPCR) en India. Aunque no es comprable directamente en XTB por restricción del mercado indio, el agente la monitoriza como termómetro del sector IVD indio.",
       "sell_rule": "Indicador sectorial de referencia para tu conocimiento directo de fabricante qPCR.",
       "clinical_vitals": null,
       "recent_history": {
-        "2026-11-13": 1341.55,
-        "2026-11-16": 1335.2,
         "2026-11-17": 1349.95,
         "2026-11-18": 1321.3,
         "2026-11-19": 1316.85,
@@ -2235,10 +2262,12 @@
         "2026-11-23": 1345.05,
         "2026-11-25": 1337.15,
         "2026-11-26": 1329.55,
-        "2026-11-27": 1307.55
+        "2026-11-27": 1297.2,
+        "2026-11-30": 1307.55,
+        "2026-12-02": 1312.05
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-27",
+      "last_session_date": "2026-12-02",
       "history_sessions": 736,
       "yahoo_url": "https://finance.yahoo.com/quote/3BBLACKBIO.BO",
       "price_history": [
@@ -2328,168 +2357,15 @@
         },
         {
           "date": "2026-11-27",
-          "price": 1307.55
-        }
-      ]
-    },
-    {
-      "ticker": "NSIS-B.CO",
-      "name": "Novonesis (Novozymes + Chr. Hansen)",
-      "category": "sat2_agtech_crispr",
-      "category_label": "Satélite 2 · AgTech, Genética Vegetal (CRISPR NGT1) y RNAi",
-      "strategy_mode": "long_term_tactical",
-      "strategy_group": "long_term",
-      "strategy_label": "Largo Plazo (Core / DCA)",
-      "currency": "DKK",
-      "exchange": "Nasdaq Copenhagen",
-      "in_base_dca": false,
-      "monthly_allocation_eur": 0.0,
-      "current_price": 442.6,
-      "prev_close": 445.4,
-      "change_1d_pct": -0.63,
-      "change_5d_pct": 1.51,
-      "change_1m_pct": -4.2,
-      "change_1y_pct": 10.54,
-      "change_2y_pct": 9.2,
-      "change_since_first_tracked_pct": -4.86,
-      "streak_days": -1,
-      "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-28 (23 sesiones guardadas): evolución acumulada -4.86% (anterior cierre registrado 445.40 DKK el 2026-11-27, -0.63%)",
-      "value_of_40eur_2y": 43.68,
-      "low_3y": 342.0,
-      "high_3y": 487.3,
-      "drawdown_3y_pct": -9.17,
-      "sma_50": 447.51,
-      "sma_200": 411.12,
-      "rsi_14": 52.0,
-      "rsi_explanation": "RSI 52/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
-      "historical_support_low": 380.0,
-      "historical_support_high": 410.0,
-      "in_support_zone": false,
-      "dist_to_support_pct": 8.0,
-      "support_explanation": "En zona media-alta de los últimos 3 años (69% del recorrido entre 342.0 y 487.3 DKK). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 410.0 DKK.",
-      "opportunity_score": 67,
-      "signal_badge": "🟢 MANTENER PLAN DCA NORMAL",
-      "signal_color": "green",
-      "alert_level": "low",
-      "reasons": [
-        "Bastante cerca de su suelo de compra de 3 años (380.0 - 410.0 DKK, a solo un +8.0% de distancia)."
-      ],
-      "thesis": "Líder mundial en microbioma agrícola, enzimas y biosoluciones (fijación biológica de nitrógeno en raíz y biofungicidas), con alianza estratégica con Corteva.",
-      "sell_rule": "Complemento defensivo de biotecnología industrial y agrícola.",
-      "clinical_vitals": null,
-      "recent_history": {
-        "2026-11-17": 451.4,
-        "2026-11-18": 451.0,
-        "2026-11-19": 440.0,
-        "2026-11-20": 441.4,
-        "2026-11-23": 436.0,
-        "2026-11-24": 435.9,
-        "2026-11-25": 444.8,
-        "2026-11-26": 446.0,
-        "2026-11-27": 445.4,
-        "2026-11-30": 442.6
-      },
-      "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 748,
-      "yahoo_url": "https://finance.yahoo.com/quote/NSIS-B.CO",
-      "price_history": [
-        {
-          "date": "2026-10-28",
-          "price": 465.2
-        },
-        {
-          "date": "2026-10-29",
-          "price": 465.3
-        },
-        {
-          "date": "2026-10-30",
-          "price": 462.0
-        },
-        {
-          "date": "2026-11-02",
-          "price": 461.5
-        },
-        {
-          "date": "2026-11-03",
-          "price": 457.7
-        },
-        {
-          "date": "2026-11-04",
-          "price": 459.2
-        },
-        {
-          "date": "2026-11-05",
-          "price": 479.9
-        },
-        {
-          "date": "2026-11-06",
-          "price": 460.0
-        },
-        {
-          "date": "2026-11-09",
-          "price": 455.8
-        },
-        {
-          "date": "2026-11-10",
-          "price": 440.2
-        },
-        {
-          "date": "2026-11-11",
-          "price": 452.5
-        },
-        {
-          "date": "2026-11-12",
-          "price": 451.7
-        },
-        {
-          "date": "2026-11-13",
-          "price": 458.9
-        },
-        {
-          "date": "2026-11-16",
-          "price": 450.6
-        },
-        {
-          "date": "2026-11-17",
-          "price": 451.4
-        },
-        {
-          "date": "2026-11-18",
-          "price": 451.0
-        },
-        {
-          "date": "2026-11-19",
-          "price": 440.0
-        },
-        {
-          "date": "2026-11-20",
-          "price": 441.4
-        },
-        {
-          "date": "2026-11-23",
-          "price": 436.0
-        },
-        {
-          "date": "2026-11-24",
-          "price": 435.9
-        },
-        {
-          "date": "2026-11-25",
-          "price": 444.8
-        },
-        {
-          "date": "2026-11-26",
-          "price": 446.0
-        },
-        {
-          "date": "2026-11-27",
-          "price": 445.4
+          "price": 1297.2
         },
         {
           "date": "2026-11-30",
-          "price": 442.6
+          "price": 1307.55
+        },
+        {
+          "date": "2026-12-02",
+          "price": 1312.05
         }
       ]
     },
@@ -2505,21 +2381,21 @@
       "exchange": "Xetra (Alemania)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 52.58,
+      "current_price": 54.32,
       "prev_close": 52.86,
-      "change_1d_pct": -0.53,
-      "change_5d_pct": -0.76,
-      "change_1m_pct": 3.95,
-      "change_1y_pct": 53.97,
-      "change_2y_pct": 173.43,
-      "change_since_first_tracked_pct": 14.23,
-      "streak_days": 2,
+      "change_1d_pct": 2.76,
+      "change_5d_pct": 2.53,
+      "change_1m_pct": 7.39,
+      "change_1y_pct": 59.06,
+      "change_2y_pct": 182.48,
+      "change_since_first_tracked_pct": 18.01,
+      "streak_days": -1,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-28 (23 sesiones guardadas): evolución acumulada +14.23% (anterior cierre registrado 52.86 EUR el 2026-11-27, -0.53%) · Encadena 2 sesiones seguidas subiendo.",
-      "value_of_40eur_2y": 109.37,
+      "memory_note": "🧠 Memoria desde 2026-10-28 (24 sesiones guardadas): evolución acumulada +18.01% (anterior cierre registrado 52.58 EUR el 2026-11-30, +3.31%)",
+      "value_of_40eur_2y": 112.99,
       "low_3y": 18.87,
       "high_3y": 57.08,
-      "drawdown_3y_pct": -7.88,
+      "drawdown_3y_pct": -4.84,
       "sma_50": 49.51,
       "sma_200": 44.52,
       "rsi_14": 27.1,
@@ -2527,8 +2403,8 @@
       "historical_support_low": 24.0,
       "historical_support_high": 27.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 94.7,
-      "support_explanation": "Cotizando cerca de sus máximos de 3 años (88% del rango entre 18.9 y 57.1 EUR). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
+      "dist_to_support_pct": 101.2,
+      "support_explanation": "Cotizando cerca de sus máximos de 3 años (93% del rango entre 18.9 y 57.1 EUR). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
       "opportunity_score": 67,
       "signal_badge": "🔬 VIGILANCIA DIARIA (FASE CLÍNICA)",
       "signal_color": "blue",
@@ -2550,11 +2426,11 @@
         "2026-11-25": 50.68,
         "2026-11-26": 52.82,
         "2026-11-27": 52.86,
-        "2026-11-30": 52.58
+        "2026-11-30": 54.32
       },
       "quote_source": "Yahoo Finance",
       "last_session_date": "2026-11-30",
-      "history_sessions": 761,
+      "history_sessions": 760,
       "yahoo_url": "https://finance.yahoo.com/quote/BAYN.DE",
       "price_history": [
         {
@@ -2651,7 +2527,7 @@
         },
         {
           "date": "2026-11-30",
-          "price": 52.58
+          "price": 54.32
         }
       ]
     },
@@ -2667,32 +2543,32 @@
       "exchange": "NASDAQ (EE. UU.)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 163.46,
-      "prev_close": 156.04,
-      "change_1d_pct": 4.76,
-      "change_5d_pct": 12.09,
-      "change_1m_pct": -11.79,
-      "change_1y_pct": 50.77,
-      "change_2y_pct": 361.75,
-      "change_since_first_tracked_pct": -8.2,
-      "streak_days": 1,
+      "current_price": 160.14,
+      "prev_close": 164.89,
+      "change_1d_pct": -2.88,
+      "change_5d_pct": 3.87,
+      "change_1m_pct": -10.44,
+      "change_1y_pct": 52.2,
+      "change_2y_pct": 365.93,
+      "change_since_first_tracked_pct": -10.06,
+      "streak_days": 2,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada -8.20% (anterior cierre registrado 155.73 USD el 2026-11-27, +4.96%)",
-      "value_of_40eur_2y": 184.7,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada -10.06% (anterior cierre registrado 163.46 USD el 2026-11-30, -2.03%) · Encadena 2 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 186.37,
       "low_3y": 16.07,
       "high_3y": 187.22,
-      "drawdown_3y_pct": -12.69,
-      "sma_50": 165.18,
-      "sma_200": 134.99,
-      "rsi_14": 55.2,
+      "drawdown_3y_pct": -14.46,
+      "sma_50": 164.93,
+      "sma_200": 135.27,
+      "rsi_14": 55.0,
       "rsi_explanation": "RSI 55/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
       "historical_support_low": 22.0,
       "historical_support_high": 26.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 528.7,
-      "support_explanation": "Cotizando cerca de sus máximos de 3 años (86% del rango entre 16.1 y 187.2 USD). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
+      "dist_to_support_pct": 515.9,
+      "support_explanation": "Cotizando cerca de sus máximos de 3 años (84% del rango entre 16.1 y 187.2 USD). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
       "opportunity_score": 61,
-      "signal_badge": "🔥 MOVIMIENTO FUERTE HOY (+4.8%)",
+      "signal_badge": "🔬 VIGILANCIA DIARIA (FASE CLÍNICA)",
       "signal_color": "blue",
       "alert_level": "medium",
       "reasons": [
@@ -2713,7 +2589,7 @@
         "cash_flow_positive": false,
         "cash_runway_months": 71,
         "shares_outstanding": 135285975.0,
-        "market_cap_musd": 22113.8,
+        "market_cap_musd": 21664.7,
         "trading_below_cash": false,
         "dilution_risk": "Bajo",
         "insiders": {
@@ -2728,7 +2604,6 @@
         "insider_activity": "Últimos 90 días: compras $0.00M (0 op.) · ventas $3.35M (11 op.). Muchas ventas son planes 10b5-1 o pago de impuestos; las compras con dinero propio son la señal fuerte."
       },
       "recent_history": {
-        "2026-11-16": 144.03,
         "2026-11-17": 143.28,
         "2026-11-18": 145.14,
         "2026-11-19": 145.59,
@@ -2737,11 +2612,12 @@
         "2026-11-24": 158.0,
         "2026-11-25": 153.36,
         "2026-11-27": 156.04,
-        "2026-11-30": 163.46
+        "2026-11-30": 164.89,
+        "2026-12-01": 160.14
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/GH",
       "price_history": [
         {
@@ -2838,7 +2714,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 163.46
+          "price": 164.89
+        },
+        {
+          "date": "2026-12-01",
+          "price": 160.14
         }
       ]
     },
@@ -2854,30 +2734,30 @@
       "exchange": "NASDAQ (EE. UU.)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 212.96,
-      "prev_close": 205.74,
-      "change_1d_pct": 3.51,
-      "change_5d_pct": 10.44,
-      "change_1m_pct": -26.58,
-      "change_1y_pct": 62.0,
-      "change_2y_pct": 48.07,
-      "change_since_first_tracked_pct": -23.8,
-      "streak_days": 1,
+      "current_price": 208.35,
+      "prev_close": 212.99,
+      "change_1d_pct": -2.18,
+      "change_5d_pct": 1.5,
+      "change_1m_pct": -11.71,
+      "change_1y_pct": 61.86,
+      "change_2y_pct": 45.75,
+      "change_since_first_tracked_pct": -25.45,
+      "streak_days": 2,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada -23.80% (anterior cierre registrado 203.75 USD el 2026-11-27, +4.52%)",
-      "value_of_40eur_2y": 59.23,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada -25.45% (anterior cierre registrado 212.96 USD el 2026-11-30, -2.16%) · Encadena 2 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 58.3,
       "low_3y": 70.3,
       "high_3y": 293.69,
-      "drawdown_3y_pct": -27.49,
-      "sma_50": 245.96,
-      "sma_200": 183.3,
-      "rsi_14": 45.2,
-      "rsi_explanation": "RSI 45/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
+      "drawdown_3y_pct": -29.06,
+      "sma_50": 245.35,
+      "sma_200": 183.76,
+      "rsi_14": 45.9,
+      "rsi_explanation": "RSI 46/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
       "historical_support_low": 105.0,
       "historical_support_high": 120.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 77.5,
-      "support_explanation": "En zona media-alta de los últimos 3 años (64% del recorrido entre 70.3 y 293.7 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 120.0 USD.",
+      "dist_to_support_pct": 73.6,
+      "support_explanation": "En zona media-alta de los últimos 3 años (62% del recorrido entre 70.3 y 293.7 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 120.0 USD.",
       "opportunity_score": 55,
       "signal_badge": "🟢 MANTENER PLAN DCA NORMAL",
       "signal_color": "green",
@@ -2889,7 +2769,6 @@
       "sell_rule": "Vigilar competencia con Thermo Fisher en NGS hospitalario y recompras en caídas fuertes.",
       "clinical_vitals": null,
       "recent_history": {
-        "2026-11-16": 198.0,
         "2026-11-17": 202.61,
         "2026-11-18": 210.01,
         "2026-11-19": 200.66,
@@ -2898,11 +2777,12 @@
         "2026-11-24": 204.52,
         "2026-11-25": 200.39,
         "2026-11-27": 205.74,
-        "2026-11-30": 212.96
+        "2026-11-30": 212.99,
+        "2026-12-01": 208.35
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/ILMN",
       "price_history": [
         {
@@ -2999,7 +2879,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 212.96
+          "price": 212.99
+        },
+        {
+          "date": "2026-12-01",
+          "price": 208.35
         }
       ]
     },
@@ -3015,21 +2899,21 @@
       "exchange": "London Stock Exchange (Reino Unido)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 200.2,
+      "current_price": 213.6,
       "prev_close": 196.6,
-      "change_1d_pct": 1.83,
-      "change_5d_pct": 2.04,
-      "change_1m_pct": -10.06,
-      "change_1y_pct": 57.64,
-      "change_2y_pct": 29.16,
-      "change_since_first_tracked_pct": -14.81,
-      "streak_days": -1,
+      "change_1d_pct": 8.65,
+      "change_5d_pct": 8.87,
+      "change_1m_pct": -4.04,
+      "change_1y_pct": 68.19,
+      "change_2y_pct": 37.81,
+      "change_since_first_tracked_pct": -9.11,
+      "streak_days": 1,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-28 (23 sesiones guardadas): evolución acumulada -14.81% (anterior cierre registrado 196.60 GBp el 2026-11-27, +1.83%)",
-      "value_of_40eur_2y": 51.66,
+      "memory_note": "🧠 Memoria desde 2026-10-28 (24 sesiones guardadas): evolución acumulada -9.11% (anterior cierre registrado 200.20 GBp el 2026-11-30, +6.69%)",
+      "value_of_40eur_2y": 55.12,
       "low_3y": 86.55,
       "high_3y": 235.0,
-      "drawdown_3y_pct": -14.81,
+      "drawdown_3y_pct": -9.11,
       "sma_50": 205.98,
       "sma_200": 146.96,
       "rsi_14": 49.3,
@@ -3037,10 +2921,10 @@
       "historical_support_low": 110.0,
       "historical_support_high": 135.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 48.3,
-      "support_explanation": "Cotizando cerca de sus máximos de 3 años (77% del rango entre 86.5 y 235.0 GBp). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
+      "dist_to_support_pct": 58.2,
+      "support_explanation": "Cotizando cerca de sus máximos de 3 años (86% del rango entre 86.5 y 235.0 GBp). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
       "opportunity_score": 55,
-      "signal_badge": "🔬 VIGILANCIA DIARIA (FASE CLÍNICA)",
+      "signal_badge": "🔥 MOVIMIENTO FUERTE HOY (+8.7%)",
       "signal_color": "blue",
       "alert_level": "medium",
       "reasons": [
@@ -3059,11 +2943,11 @@
         "2026-11-25": 195.3,
         "2026-11-26": 198.0,
         "2026-11-27": 196.6,
-        "2026-11-30": 200.2
+        "2026-11-30": 213.6
       },
       "quote_source": "Yahoo Finance",
       "last_session_date": "2026-11-30",
-      "history_sessions": 759,
+      "history_sessions": 758,
       "yahoo_url": "https://finance.yahoo.com/quote/ONT.L",
       "price_history": [
         {
@@ -3160,7 +3044,7 @@
         },
         {
           "date": "2026-11-30",
-          "price": 200.2
+          "price": 213.6
         }
       ]
     },
@@ -3176,30 +3060,30 @@
       "exchange": "NYSE Arca / UCITS",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 18.1,
-      "prev_close": 17.9,
-      "change_1d_pct": 1.11,
-      "change_5d_pct": 7.67,
-      "change_1m_pct": 1.68,
-      "change_1y_pct": -5.29,
-      "change_2y_pct": 22.37,
-      "change_since_first_tracked_pct": 2.43,
-      "streak_days": 1,
+      "current_price": 18.24,
+      "prev_close": 18.17,
+      "change_1d_pct": 0.39,
+      "change_5d_pct": 4.59,
+      "change_1m_pct": 3.52,
+      "change_1y_pct": -4.35,
+      "change_2y_pct": 23.16,
+      "change_since_first_tracked_pct": 3.23,
+      "streak_days": 2,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-27 (23 sesiones guardadas): evolución acumulada +2.43% (anterior cierre registrado 17.88 USD el 2026-11-27, +1.23%)",
-      "value_of_40eur_2y": 48.95,
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada +3.23% (anterior cierre registrado 18.10 USD el 2026-11-30, +0.77%) · Encadena 2 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 49.26,
       "low_3y": 12.97,
       "high_3y": 21.84,
-      "drawdown_3y_pct": -17.13,
-      "sma_50": 18.23,
+      "drawdown_3y_pct": -16.48,
+      "sma_50": 18.21,
       "sma_200": 17.44,
-      "rsi_14": 40.3,
-      "rsi_explanation": "RSI 40/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
+      "rsi_14": 43.9,
+      "rsi_explanation": "RSI 44/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
       "historical_support_low": 13.0,
       "historical_support_high": 15.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 20.7,
-      "support_explanation": "En zona media-alta de los últimos 3 años (58% del recorrido entre 13.0 y 21.8 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 15.0 USD.",
+      "dist_to_support_pct": 21.6,
+      "support_explanation": "En zona media-alta de los últimos 3 años (59% del recorrido entre 13.0 y 21.8 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 15.0 USD.",
       "opportunity_score": 55,
       "signal_badge": "🟢 MANTENER PLAN DCA NORMAL",
       "signal_color": "green",
@@ -3211,7 +3095,6 @@
       "sell_rule": "Alternativa táctica cuando el mercado chino de salud cotiza en mínimos.",
       "clinical_vitals": null,
       "recent_history": {
-        "2026-11-16": 17.81,
         "2026-11-17": 17.81,
         "2026-11-18": 17.46,
         "2026-11-19": 17.45,
@@ -3220,11 +3103,12 @@
         "2026-11-24": 17.12,
         "2026-11-25": 17.07,
         "2026-11-27": 17.9,
-        "2026-11-30": 18.1
+        "2026-11-30": 18.17,
+        "2026-12-01": 18.24
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/KURE",
       "price_history": [
         {
@@ -3321,7 +3205,172 @@
         },
         {
           "date": "2026-11-30",
-          "price": 18.1
+          "price": 18.17
+        },
+        {
+          "date": "2026-12-01",
+          "price": 18.24
+        }
+      ]
+    },
+    {
+      "ticker": "NSIS-B.CO",
+      "name": "Novonesis (Novozymes + Chr. Hansen)",
+      "category": "sat2_agtech_crispr",
+      "category_label": "Satélite 2 · AgTech, Genética Vegetal (CRISPR NGT1) y RNAi",
+      "strategy_mode": "long_term_tactical",
+      "strategy_group": "long_term",
+      "strategy_label": "Largo Plazo (Core / DCA)",
+      "currency": "DKK",
+      "exchange": "Nasdaq Copenhagen",
+      "in_base_dca": false,
+      "monthly_allocation_eur": 0.0,
+      "current_price": 454.0,
+      "prev_close": 445.4,
+      "change_1d_pct": 1.93,
+      "change_5d_pct": 4.13,
+      "change_1m_pct": -1.73,
+      "change_1y_pct": 13.39,
+      "change_2y_pct": 12.02,
+      "change_since_first_tracked_pct": -2.41,
+      "streak_days": -2,
+      "support_transition": "unchanged",
+      "memory_note": "🧠 Memoria desde 2026-10-28 (24 sesiones guardadas): evolución acumulada -2.41% (anterior cierre registrado 442.60 DKK el 2026-11-30, +2.58%) · Encadena 2 sesiones seguidas corrigiendo (vigilar posible suelo).",
+      "value_of_40eur_2y": 44.81,
+      "low_3y": 342.0,
+      "high_3y": 487.3,
+      "drawdown_3y_pct": -6.83,
+      "sma_50": 447.51,
+      "sma_200": 411.12,
+      "rsi_14": 52.0,
+      "rsi_explanation": "RSI 52/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
+      "historical_support_low": 380.0,
+      "historical_support_high": 410.0,
+      "in_support_zone": false,
+      "dist_to_support_pct": 10.7,
+      "support_explanation": "Cotizando cerca de sus máximos de 3 años (77% del rango entre 342.0 y 487.3 DKK). Significa que la empresa va como un tiro y el mercado la premia, pero no está 'barata' hoy: mantén solo tu pequeña cuota automática mensual sin meter dinero extra de golpe.",
+      "opportunity_score": 55,
+      "signal_badge": "🟢 MANTENER PLAN DCA NORMAL",
+      "signal_color": "green",
+      "alert_level": "low",
+      "reasons": [
+        "Cotizando por encima de su suelo de rebajas de 3 años (380.0 - 410.0 DKK). Para tu cuota fija mensual (DCA) sigue adelante sin problema; para meter dinero extra de golpe, sería mejor dejar una Orden Limitada en 410.0 DKK."
+      ],
+      "thesis": "Líder mundial en microbioma agrícola, enzimas y biosoluciones (fijación biológica de nitrógeno en raíz y biofungicidas), con alianza estratégica con Corteva.",
+      "sell_rule": "Complemento defensivo de biotecnología industrial y agrícola.",
+      "clinical_vitals": null,
+      "recent_history": {
+        "2026-11-17": 451.4,
+        "2026-11-18": 451.0,
+        "2026-11-19": 440.0,
+        "2026-11-20": 441.4,
+        "2026-11-23": 436.0,
+        "2026-11-24": 435.9,
+        "2026-11-25": 444.8,
+        "2026-11-26": 446.0,
+        "2026-11-27": 445.4,
+        "2026-11-30": 454.0
+      },
+      "quote_source": "Yahoo Finance",
+      "last_session_date": "2026-11-30",
+      "history_sessions": 747,
+      "yahoo_url": "https://finance.yahoo.com/quote/NSIS-B.CO",
+      "price_history": [
+        {
+          "date": "2026-10-28",
+          "price": 465.2
+        },
+        {
+          "date": "2026-10-29",
+          "price": 465.3
+        },
+        {
+          "date": "2026-10-30",
+          "price": 462.0
+        },
+        {
+          "date": "2026-11-02",
+          "price": 461.5
+        },
+        {
+          "date": "2026-11-03",
+          "price": 457.7
+        },
+        {
+          "date": "2026-11-04",
+          "price": 459.2
+        },
+        {
+          "date": "2026-11-05",
+          "price": 479.9
+        },
+        {
+          "date": "2026-11-06",
+          "price": 460.0
+        },
+        {
+          "date": "2026-11-09",
+          "price": 455.8
+        },
+        {
+          "date": "2026-11-10",
+          "price": 440.2
+        },
+        {
+          "date": "2026-11-11",
+          "price": 452.5
+        },
+        {
+          "date": "2026-11-12",
+          "price": 451.7
+        },
+        {
+          "date": "2026-11-13",
+          "price": 458.9
+        },
+        {
+          "date": "2026-11-16",
+          "price": 450.6
+        },
+        {
+          "date": "2026-11-17",
+          "price": 451.4
+        },
+        {
+          "date": "2026-11-18",
+          "price": 451.0
+        },
+        {
+          "date": "2026-11-19",
+          "price": 440.0
+        },
+        {
+          "date": "2026-11-20",
+          "price": 441.4
+        },
+        {
+          "date": "2026-11-23",
+          "price": 436.0
+        },
+        {
+          "date": "2026-11-24",
+          "price": 435.9
+        },
+        {
+          "date": "2026-11-25",
+          "price": 444.8
+        },
+        {
+          "date": "2026-11-26",
+          "price": 446.0
+        },
+        {
+          "date": "2026-11-27",
+          "price": 445.4
+        },
+        {
+          "date": "2026-11-30",
+          "price": 454.0
         }
       ]
     },
@@ -3337,21 +3386,21 @@
       "exchange": "Xetra (Alemania)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 774.4,
+      "current_price": 766.2,
       "prev_close": 791.1,
-      "change_1d_pct": -2.11,
-      "change_5d_pct": 6.78,
-      "change_1m_pct": -25.37,
-      "change_1y_pct": -48.03,
-      "change_2y_pct": 21.99,
-      "change_since_first_tracked_pct": -23.48,
-      "streak_days": 5,
+      "change_1d_pct": -3.15,
+      "change_5d_pct": 5.65,
+      "change_1m_pct": -26.16,
+      "change_1y_pct": -48.58,
+      "change_2y_pct": 20.7,
+      "change_since_first_tracked_pct": -24.29,
+      "streak_days": -1,
       "support_transition": "unchanged",
-      "memory_note": "🧠 Memoria desde 2026-10-28 (23 sesiones guardadas): evolución acumulada -23.48% (anterior cierre registrado 791.10 EUR el 2026-11-27, -2.11%) · Encadena 5 sesiones seguidas subiendo.",
-      "value_of_40eur_2y": 48.8,
-      "low_3y": 276.0,
+      "memory_note": "🧠 Memoria desde 2026-10-28 (24 sesiones guardadas): evolución acumulada -24.29% (anterior cierre registrado 774.40 EUR el 2026-11-30, -1.06%)",
+      "value_of_40eur_2y": 48.28,
+      "low_3y": 278.0,
       "high_3y": 1988.5,
-      "drawdown_3y_pct": -61.06,
+      "drawdown_3y_pct": -61.47,
       "sma_50": 915.24,
       "sma_200": 1173.7,
       "rsi_14": 36.0,
@@ -3359,8 +3408,8 @@
       "historical_support_low": 460.0,
       "historical_support_high": 510.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 51.8,
-      "support_explanation": "Precio razonable en la mitad baja de los últimos 3 años (está en el 29% de su rango entre el mínimo de 276.0 EUR y el máximo de 1988.5 EUR). Su zona de 'chollo histórico' empieza si baja a 510.0 EUR.",
+      "dist_to_support_pct": 50.2,
+      "support_explanation": "Precio razonable en la mitad baja de los últimos 3 años (está en el 29% de su rango entre el mínimo de 278.0 EUR y el máximo de 1988.5 EUR). Su zona de 'chollo histórico' empieza si baja a 510.0 EUR.",
       "opportunity_score": 55,
       "signal_badge": "🔬 VIGILANCIA DIARIA (FASE CLÍNICA)",
       "signal_color": "blue",
@@ -3381,11 +3430,11 @@
         "2026-11-25": 735.8,
         "2026-11-26": 765.7,
         "2026-11-27": 791.1,
-        "2026-11-30": 774.4
+        "2026-11-30": 766.2
       },
       "quote_source": "Yahoo Finance",
       "last_session_date": "2026-11-30",
-      "history_sessions": 761,
+      "history_sessions": 760,
       "yahoo_url": "https://finance.yahoo.com/quote/RHM.DE",
       "price_history": [
         {
@@ -3482,7 +3531,7 @@
         },
         {
           "date": "2026-11-30",
-          "price": 774.4
+          "price": 766.2
         }
       ]
     },
@@ -3498,30 +3547,30 @@
       "exchange": "NASDAQ (EE. UU.)",
       "in_base_dca": false,
       "monthly_allocation_eur": 0.0,
-      "current_price": 19.86,
-      "prev_close": 10.63,
-      "change_1d_pct": 86.88,
-      "change_5d_pct": 99.65,
-      "change_1m_pct": 22.62,
-      "change_1y_pct": 11.04,
-      "change_2y_pct": 3.52,
-      "change_since_first_tracked_pct": 29.55,
-      "streak_days": 4,
-      "support_transition": "exited_support",
-      "memory_note": "📈 Ha rebotado y salido al alza de su zona de soporte (venía de 10.63 USD el 2026-11-27).",
-      "value_of_40eur_2y": 41.41,
-      "low_3y": 2.03,
+      "current_price": 23.48,
+      "prev_close": 20.41,
+      "change_1d_pct": 15.04,
+      "change_5d_pct": 127.52,
+      "change_1m_pct": 46.48,
+      "change_1y_pct": 36.04,
+      "change_2y_pct": 22.29,
+      "change_since_first_tracked_pct": 53.16,
+      "streak_days": 5,
+      "support_transition": "unchanged",
+      "memory_note": "🧠 Memoria desde 2026-10-27 (24 sesiones guardadas): evolución acumulada +53.16% (anterior cierre registrado 19.86 USD el 2026-11-30, +18.23%) · Encadena 5 sesiones seguidas subiendo.",
+      "value_of_40eur_2y": 48.92,
+      "low_3y": 2.1,
       "high_3y": 36.7,
-      "drawdown_3y_pct": -45.87,
-      "sma_50": 15.21,
-      "sma_200": 15.99,
-      "rsi_14": 55.6,
-      "rsi_explanation": "RSI 56/100 (Zona templada / Equilibrio): Ni hay fiebre compradora ni pánico vendedor. Precio moviéndose con normalidad para tu compra mensual DCA.",
+      "drawdown_3y_pct": -36.02,
+      "sma_50": 15.35,
+      "sma_200": 16.04,
+      "rsi_14": 63.1,
+      "rsi_explanation": "RSI 63/100 (Zona cálida / Fuerte): La acción lleva semanas subiendo con fuerza porque hay mucho interés comprador.",
       "historical_support_low": 14.0,
       "historical_support_high": 18.0,
       "in_support_zone": false,
-      "dist_to_support_pct": 10.3,
-      "support_explanation": "En zona media-alta de los últimos 3 años (51% del recorrido entre 2.0 y 36.7 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 18.0 USD.",
+      "dist_to_support_pct": 30.4,
+      "support_explanation": "En zona media-alta de los últimos 3 años (62% del recorrido entre 2.1 y 36.7 USD). Para tu compra automática mensual (DCA) está bien porque promedias precio, pero si quisieras hacer una compra extra buscando rebajas, deberías dejar puesta una 'Orden Limitada' (compra automática condicional) en torno a 18.0 USD.",
       "opportunity_score": 37,
       "signal_badge": "⚠️ VIGILAR CAJA (<15 MESES)",
       "signal_color": "amber",
@@ -3543,7 +3592,7 @@
         "cash_flow_positive": false,
         "cash_runway_months": 14,
         "shares_outstanding": 799763918.0,
-        "market_cap_musd": 15883.3,
+        "market_cap_musd": 18778.5,
         "trading_below_cash": false,
         "dilution_risk": "Medio",
         "insiders": {
@@ -3558,7 +3607,6 @@
         "insider_activity": "Sin compras ni ventas en mercado abierto en 90 días (6 Form 4 revisados: concesiones, opciones, etc.)."
       },
       "recent_history": {
-        "2026-11-16": 11.82,
         "2026-11-17": 10.67,
         "2026-11-18": 10.5,
         "2026-11-19": 10.57,
@@ -3567,11 +3615,12 @@
         "2026-11-24": 10.5,
         "2026-11-25": 10.59,
         "2026-11-27": 10.63,
-        "2026-11-30": 19.86
+        "2026-11-30": 20.41,
+        "2026-12-01": 23.48
       },
       "quote_source": "Yahoo Finance",
-      "last_session_date": "2026-11-30",
-      "history_sessions": 752,
+      "last_session_date": "2026-12-01",
+      "history_sessions": 751,
       "yahoo_url": "https://finance.yahoo.com/quote/SMMT",
       "price_history": [
         {
@@ -3668,7 +3717,11 @@
         },
         {
           "date": "2026-11-30",
-          "price": 19.86
+          "price": 20.41
+        },
+        {
+          "date": "2026-12-01",
+          "price": 23.48
         }
       ]
     }
@@ -3677,42 +3730,72 @@
     {
       "source": "FierceBiotech",
       "category": "Biotech & FDA",
-      "title": "<a href=\"https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech\" hreflang=\"en\">GSK subs in AZ vet to replace cancer chief heading to BioNTech</a>",
-      "url": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
-      "published": "Nov 30, 2026 10:24am",
+      "title": "<a href=\"https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes\" hreflang=\"en\">IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes</a>",
+      "url": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
+      "published": "Dec 1, 2026 1:38pm",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual."
     },
     {
       "source": "FierceBiotech",
       "category": "Biotech & FDA",
-      "title": "<a href=\"https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial\" hreflang=\"en\">J&amp;J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial</a>",
-      "url": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
-      "published": "Nov 30, 2026 9:44am",
+      "title": "<a href=\"https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact\" hreflang=\"en\">Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design</a>",
+      "url": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
+      "published": "Dec 1, 2026 9:10am",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
+      "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
+    },
+    {
+      "source": "FierceBiotech",
+      "category": "Biotech & FDA",
+      "title": "<a href=\"https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team\" hreflang=\"en\">Novartis reshuffles top cancer team</a>",
+      "url": "https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team",
+      "published": "Dec 1, 2026 9:25am",
+      "is_new_today": true,
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual."
     },
     {
       "source": "FierceBiotech",
       "category": "Biotech & FDA",
-      "title": "<a href=\"https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death\" hreflang=\"en\">Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit</a>",
-      "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
-      "published": "Nov 30, 2026 9:42am",
+      "title": "<a href=\"https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner\" hreflang=\"en\">MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner</a>",
+      "url": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+      "published": "Dec 1, 2026 9:24am",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual."
     },
     {
-      "source": "FierceBiotech",
-      "category": "Biotech & FDA",
-      "title": "<a href=\"https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock\" hreflang=\"en\">FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock</a>",
-      "url": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
-      "published": "Nov 30, 2026 8:45am",
+      "source": "AgFunderNews (AgTech & CRISPR)",
+      "category": "AgTech & Genética Vegetal",
+      "title": "Calyx raises $10m to give poultry integrators an AI view of the whole flock",
+      "url": "https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock",
+      "published": "Tue, 01 Dec 2026 16:16:10 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
-      "explanation_es": "🧬 Impacto en tus Satélites 1 y 4 (Biotecnología y Diagnóstico): Movimiento relevante en el ecosistema farma/biotech internacional. Recuerda que mientras las startups clínicas (BCYC, BEAM, SMMT) se juegan el éxito en cada ensayo de la FDA, gigantes como Thermo Fisher (TMO) y Danaher (DHR) ganan dinero vendiendo los equipos, secuenciadores y reactivos a todos los laboratorios por igual."
+      "first_seen_date": "2026-12-02",
+      "explanation_es": "🌱 Impacto en tu Satélite 2 (Agricultura y Biotecnología Vegetal): Los movimientos en cadenas de suministro agroalimentarias, proteínas alternativas y bioinsumos refuerzan la necesidad de semillas más resistentes y biopesticidas, el negocio central de Vylor (VYLR, semillas) y Novonesis (bioinsumos)."
+    },
+    {
+      "source": "AgFunderNews (AgTech & CRISPR)",
+      "category": "AgTech & Genética Vegetal",
+      "title": "Sweet protein market heats up as UnSugar secures FDA ‘no questions’ letter for brazzein",
+      "url": "https://agfundernews.com/in-progress-sweet-protein-market-heats-up-as-unsugar-secures-fda-no-questions-letter-for-brazzein",
+      "published": "Tue, 01 Dec 2026 13:00:39 +0000",
+      "is_new_today": true,
+      "first_seen_date": "2026-12-02",
+      "explanation_es": "🌱 Impacto en tu Satélite 2 (Agricultura y Biotecnología Vegetal): Los movimientos en cadenas de suministro agroalimentarias, proteínas alternativas y bioinsumos refuerzan la necesidad de semillas más resistentes y biopesticidas, el negocio central de Vylor (VYLR, semillas) y Novonesis (bioinsumos)."
+    },
+    {
+      "source": "AgFunderNews (AgTech & CRISPR)",
+      "category": "AgTech & Genética Vegetal",
+      "title": "How George Lucas’ sheep inspired an ICU nurse to change livestock management",
+      "url": "https://agfundernews.com/how-george-lucas-sheep-inspired-an-icu-nurse-to-change-livestock-management",
+      "published": "Mon, 30 Nov 2026 16:35:36 +0000",
+      "is_new_today": true,
+      "first_seen_date": "2026-12-02",
+      "explanation_es": "🌱 Impacto en tu Satélite 2 (Agricultura y Biotecnología Vegetal): Los movimientos en cadenas de suministro agroalimentarias, proteínas alternativas y bioinsumos refuerzan la necesidad de semillas más resistentes y biopesticidas, el negocio central de Vylor (VYLR, semillas) y Novonesis (bioinsumos)."
     },
     {
       "source": "AgFunderNews (AgTech & CRISPR)",
@@ -3720,118 +3803,88 @@
       "title": "Ceres AI eyes 30% revenue growth, hires new CEO to tackle ag’s ‘last mile’ AI challenge",
       "url": "https://agfundernews.com/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ags-last-mile-ai-challenge",
       "published": "Mon, 30 Nov 2026 14:00:24 +0000",
-      "is_new_today": true,
-      "first_seen_date": "2026-11-30",
-      "explanation_es": "🌱 Impacto en tu Satélite 2 (Agricultura y Biotecnología Vegetal): Los movimientos en cadenas de suministro agroalimentarias, proteínas alternativas y bioinsumos refuerzan la necesidad de semillas más resistentes y biopesticidas, el negocio central de Vylor (VYLR, semillas) y Novonesis (bioinsumos)."
-    },
-    {
-      "source": "AgFunderNews (AgTech & CRISPR)",
-      "category": "AgTech & Genética Vegetal",
-      "title": "Sauder’s Eggs rolls out ‘ethically hatched’ eggs as in-ovo sexing gains traction in US",
-      "url": "https://agfundernews.com/sauders-eggs-rolls-out-ethically-hatched-eggs-as-in-ovo-sexing-gains-traction-in-us",
-      "published": "Mon, 30 Nov 2026 11:00:00 +0000",
-      "is_new_today": true,
-      "first_seen_date": "2026-11-30",
-      "explanation_es": "🌱 Impacto en tu Satélite 2 (Agricultura y Biotecnología Vegetal): Los movimientos en cadenas de suministro agroalimentarias, proteínas alternativas y bioinsumos refuerzan la necesidad de semillas más resistentes y biopesticidas, el negocio central de Vylor (VYLR, semillas) y Novonesis (bioinsumos)."
-    },
-    {
-      "source": "AgFunderNews (AgTech & CRISPR)",
-      "category": "AgTech & Genética Vegetal",
-      "title": "🎥 What makes external innovation partnerships work? In conversation with Cargill",
-      "url": "https://agfundernews.com/%f0%9f%8e%a5-what-makes-external-innovation-partnerships-work-in-conversation-with-cargill",
-      "published": "Fri, 27 Nov 2026 09:08:19 +0000",
-      "is_new_today": true,
-      "first_seen_date": "2026-11-30",
-      "explanation_es": "🌱 Impacto en tu Satélite 2 (Agricultura y Biotecnología Vegetal): Los movimientos en cadenas de suministro agroalimentarias, proteínas alternativas y bioinsumos refuerzan la necesidad de semillas más resistentes y biopesticidas, el negocio central de Vylor (VYLR, semillas) y Novonesis (bioinsumos)."
-    },
-    {
-      "source": "AgFunderNews (AgTech & CRISPR)",
-      "category": "AgTech & Genética Vegetal",
-      "title": "AgriFood Signals: SenseNet lands $43m for wildfire detection, TASTED raises $6.5m, IKEA fights food loss",
-      "url": "https://agfundernews.com/agrifood-signals-sensenet-lands-43m-for-wildfire-detection-tasted-raises-6-5m-ikea-fights-food-loss",
-      "published": "Thu, 26 Nov 2026 14:00:34 +0000",
-      "is_new_today": true,
+      "is_new_today": false,
       "first_seen_date": "2026-11-30",
       "explanation_es": "🌱 Impacto en tu Satélite 2 (Agricultura y Biotecnología Vegetal): Los movimientos en cadenas de suministro agroalimentarias, proteínas alternativas y bioinsumos refuerzan la necesidad de semillas más resistentes y biopesticidas, el negocio central de Vylor (VYLR, semillas) y Novonesis (bioinsumos)."
     },
     {
       "source": "Defense News",
       "category": "Geopolítica & Defensa",
-      "title": "Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany",
-      "url": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/",
-      "published": "Mon, 30 Nov 2026 19:55:25 +0000",
+      "title": "New NATO Arctic force launches inaugural drills with Finnish troops",
+      "url": "https://www.defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
+      "published": "Tue, 01 Dec 2026 22:02:13 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
     },
     {
       "source": "Defense News",
       "category": "Geopolítica & Defensa",
-      "title": "Global defense bank launched as other nations given extra time to join",
-      "url": "https://www.defensenews.com/global/europe/2026/11/30/global-defense-bank-launched-as-other-nations-given-extra-time-to-join/",
-      "published": "Mon, 30 Nov 2026 17:56:06 +0000",
+      "title": "US forces respond to unauthorized drone activity at RAF Lakenheath",
+      "url": "https://www.defensenews.com/global/europe/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+      "published": "Tue, 01 Dec 2026 20:10:07 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
     },
     {
       "source": "Defense News",
       "category": "Geopolítica & Defensa",
-      "title": "Poland picks Palantir’s Maven to power military decision-making with AI",
-      "url": "https://www.defensenews.com/global/europe/2026/11/30/poland-picks-palantirs-maven-to-power-military-decision-making-with-ai/",
-      "published": "Mon, 30 Nov 2026 17:46:34 +0000",
+      "title": "Turkey sells East Libya patrol vessels, raising ruler Haftar’s profile",
+      "url": "https://www.defensenews.com/global/mideast-africa/2026/12/01/turkey-sells-east-libya-two-patrol-vessels-raising-ruler-haftars-profile/",
+      "published": "Tue, 01 Dec 2026 19:36:32 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
     },
     {
       "source": "Defense News",
       "category": "Geopolítica & Defensa",
-      "title": "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes",
-      "url": "https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/",
-      "published": "Mon, 30 Nov 2026 16:53:51 +0000",
+      "title": "US Navy faces retention crisis among pilots, flight officers, rear admiral says",
+      "url": "https://www.defensenews.com/naval/2026/12/01/us-navy-faces-retention-crisis-among-pilots-flight-officers-rear-admiral-says/",
+      "published": "Tue, 01 Dec 2026 18:38:13 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
     },
     {
       "source": "Breaking Defense",
       "category": "Geopolítica & Defensa",
-      "title": "Italy assessing the M-346F light fighter for drone warfare",
-      "url": "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare/",
-      "published": "Mon, 30 Nov 2026 18:47:28 +0000",
+      "title": "Senate Democrats propose adding Iran War funding restrictions to CR",
+      "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/",
+      "published": "Wed, 02 Dec 2026 00:03:48 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
     },
     {
       "source": "Breaking Defense",
       "category": "Geopolítica & Defensa",
-      "title": "Navies shouldn’t watch the sea with their warships alone",
-      "url": "https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone/",
-      "published": "Mon, 30 Nov 2026 18:19:41 +0000",
+      "title": "Military training environments are ‘spotty at best,’ creating cognitive burden: Officials",
+      "url": "https://breakingdefense.com/2026/12/military-training-environments-are-spotty-at-best-creating-cognitive-burden-officials/",
+      "published": "Tue, 01 Dec 2026 21:44:37 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
     },
     {
       "source": "Breaking Defense",
       "category": "Geopolítica & Defensa",
-      "title": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
-      "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
-      "published": "Mon, 30 Nov 2026 17:47:00 +0000",
+      "title": "Sikorsky nabs $1.8 billion contract for new Coast Guard MH-60R helicopters",
+      "url": "https://breakingdefense.com/2026/12/sikorsky-nabs-1-8-billion-contract-for-new-coast-guard-mh-60r-helicopters/",
+      "published": "Tue, 01 Dec 2026 20:06:27 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
     },
     {
       "source": "Breaking Defense",
       "category": "Geopolítica & Defensa",
-      "title": "UAE’s EDGE Group unveils Shaheen drone interceptor",
-      "url": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/",
-      "published": "Mon, 30 Nov 2026 17:14:00 +0000",
+      "title": "Keeping satellites in the fight: Why on-orbit servicing matters for national security",
+      "url": "https://breakingdefense.com/2026/12/keeping-satellites-in-the-fight-why-on-orbit-servicing-matters-for-national-security/",
+      "published": "Tue, 01 Dec 2026 19:26:00 +0000",
       "is_new_today": true,
-      "first_seen_date": "2026-11-30",
+      "first_seen_date": "2026-12-02",
       "explanation_es": "🛡️ Impacto en tu Satélite 3 (Geopolítica y Defensa): Confirma que los presupuestos de defensa, munición y despliegue militar en Europa y la OTAN siguen en fase expansiva obligatoria. Esto alimenta directamente la cartera de contratos del ETF VanEck Defense (DFNS.MI) y de Rheinmetall (RHM.DE)."
     },
     {
